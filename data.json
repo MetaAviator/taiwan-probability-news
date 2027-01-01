@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:50:59+00:00",
+  "generated_at": "2027-01-01T04:01:49+00:00",
   "events": [
     {
       "id": "tw-rates-2027-03-18",
@@ -89,22 +89,22 @@
       "result": null,
       "forecast": {
         "probabilities": {
-          "up": 15,
-          "flat": 65,
-          "down": 20
+          "up": 30,
+          "flat": 40,
+          "down": 30
         },
         "factors": [
           {
-            "evidence_id": "inflation",
-            "outcome": "flat",
-            "impact": "支持",
-            "observation": "2026-11 · 2.53％"
-          },
-          {
             "evidence_id": "latest",
-            "outcome": "flat",
+            "outcome": "up",
             "impact": "不確定",
             "observation": "2.125％ · 來源日期 2026-12-17"
+          },
+          {
+            "evidence_id": "inflation",
+            "outcome": "flat",
+            "impact": "反對",
+            "observation": "2026-11 · 2.53％"
           },
           {
             "evidence_id": "decision",
@@ -113,11 +113,16 @@
             "observation": "中央銀行理監事聯席會議決議新聞稿"
           }
         ],
-        "model": "qwen3.5:9b-vibe-64k",
-        "issued_at": "2027-01-01T03:50:43+00:00",
-        "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+        "raw_scores": {
+          "up": 30,
+          "flat": 40,
+          "down": 30
+        },
+        "model": "Qwen3-4B-Q4_K_M",
+        "issued_at": "2027-01-01T03:58:58+00:00",
+        "evidence_cutoff": "2027-01-01T03:58:03+00:00",
         "version": 4,
-        "provider": "ollama",
+        "provider": "llama",
         "issue_deadline": "2027-03-18T00:00:00+08:00",
         "evidence": [
           {
@@ -141,19 +146,20 @@
         ],
         "reference": "2.125％",
         "source_fetched_at": {
-          "dgbas_cpi": "2027-01-01T03:50:30+00:00",
-          "dgbas_news": "2027-01-01T03:50:22+00:00",
-          "cbc_rates": "2027-01-01T03:50:20+00:00",
-          "cbc_news": "2027-01-01T03:50:29+00:00",
-          "cbc_calendar": "2027-01-01T03:50:21+00:00",
-          "tw_trade": "2027-01-01T03:50:22+00:00",
-          "bls_series": "2027-01-01T03:50:22+00:00",
-          "fed_news": "2027-01-01T03:50:22+00:00",
-          "fed_calendar": "2027-01-01T03:50:22+00:00",
-          "bea_news": "2027-01-01T03:50:23+00:00",
-          "gdelt": "2027-01-01T03:50:23+00:00",
-          "google_trends": "2027-01-01T03:50:23+00:00",
-          "wiki_attention": "2027-01-01T03:50:24+00:00"
+          "dgbas_cpi": "2027-01-01T03:58:03+00:00",
+          "dgbas_news": "2027-01-01T03:57:46+00:00",
+          "dgbas_calendar": "2027-01-01T03:57:48+00:00",
+          "cbc_rates": "2027-01-01T03:57:44+00:00",
+          "cbc_news": "2027-01-01T03:57:52+00:00",
+          "cbc_calendar": "2027-01-01T03:57:45+00:00",
+          "tw_trade": "2027-01-01T03:57:47+00:00",
+          "bls_series": "2027-01-01T03:57:46+00:00",
+          "fed_news": "2027-01-01T03:57:47+00:00",
+          "fed_calendar": "2027-01-01T03:57:47+00:00",
+          "bea_news": "2027-01-01T03:57:47+00:00",
+          "gdelt": "2027-01-01T03:57:47+00:00",
+          "google_trends": "2027-01-01T03:57:47+00:00",
+          "wiki_attention": "2027-01-01T03:57:48+00:00"
         },
         "evidence_fingerprint": "95716d547bc37de3c23ac951b136a2cec71f47c898859dabd23e1bacadc4db76"
       },
@@ -228,11 +234,87 @@
             "wiki_attention": "2027-01-01T03:50:24+00:00"
           },
           "evidence_fingerprint": "95716d547bc37de3c23ac951b136a2cec71f47c898859dabd23e1bacadc4db76"
+        },
+        {
+          "probabilities": {
+            "up": 30,
+            "flat": 40,
+            "down": 30
+          },
+          "factors": [
+            {
+              "evidence_id": "latest",
+              "outcome": "up",
+              "impact": "不確定",
+              "observation": "2.125％ · 來源日期 2026-12-17"
+            },
+            {
+              "evidence_id": "inflation",
+              "outcome": "flat",
+              "impact": "反對",
+              "observation": "2026-11 · 2.53％"
+            },
+            {
+              "evidence_id": "decision",
+              "outcome": "flat",
+              "impact": "不確定",
+              "observation": "中央銀行理監事聯席會議決議新聞稿"
+            }
+          ],
+          "raw_scores": {
+            "up": 30,
+            "flat": 40,
+            "down": 30
+          },
+          "model": "Qwen3-4B-Q4_K_M",
+          "issued_at": "2027-01-01T03:58:58+00:00",
+          "evidence_cutoff": "2027-01-01T03:58:03+00:00",
+          "version": 4,
+          "provider": "llama",
+          "issue_deadline": "2027-03-18T00:00:00+08:00",
+          "evidence": [
+            {
+              "id": "latest",
+              "title": "最近央行公告或歷史表中的重貼現率",
+              "value": "2.125％ · 來源日期 2026-12-17",
+              "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
+            },
+            {
+              "id": "decision",
+              "title": "央行決議索引",
+              "value": "中央銀行理監事聯席會議決議新聞稿",
+              "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
+            },
+            {
+              "id": "inflation",
+              "title": "最新臺灣 CPI 年增率",
+              "value": "2026-11 · 2.53％",
+              "url": "https://data.gov.tw/dataset/9158"
+            }
+          ],
+          "reference": "2.125％",
+          "source_fetched_at": {
+            "dgbas_cpi": "2027-01-01T03:58:03+00:00",
+            "dgbas_news": "2027-01-01T03:57:46+00:00",
+            "dgbas_calendar": "2027-01-01T03:57:48+00:00",
+            "cbc_rates": "2027-01-01T03:57:44+00:00",
+            "cbc_news": "2027-01-01T03:57:52+00:00",
+            "cbc_calendar": "2027-01-01T03:57:45+00:00",
+            "tw_trade": "2027-01-01T03:57:47+00:00",
+            "bls_series": "2027-01-01T03:57:46+00:00",
+            "fed_news": "2027-01-01T03:57:47+00:00",
+            "fed_calendar": "2027-01-01T03:57:47+00:00",
+            "bea_news": "2027-01-01T03:57:47+00:00",
+            "gdelt": "2027-01-01T03:57:47+00:00",
+            "google_trends": "2027-01-01T03:57:47+00:00",
+            "wiki_attention": "2027-01-01T03:57:48+00:00"
+          },
+          "evidence_fingerprint": "95716d547bc37de3c23ac951b136a2cec71f47c898859dabd23e1bacadc4db76"
         }
       ],
       "heat": {
-        "score": 31,
-        "coverage": 20,
+        "score": 18,
+        "coverage": 40,
         "factors": [
           {
             "id": "google",
@@ -241,7 +323,7 @@
             "weight": 35,
             "detail": "未取得相符的熱門榜數字",
             "source_url": "https://trends.google.com/trending?geo=TW",
-            "observed_at": "2027-01-01T03:50:23+00:00"
+            "observed_at": "2027-01-01T03:57:47+00:00"
           },
           {
             "id": "media",
@@ -250,7 +332,7 @@
             "weight": 25,
             "detail": "取樣中未找到可可靠比對的網域",
             "source_url": "https://www.gdeltproject.org/",
-            "observed_at": "2027-01-01T03:50:23+00:00"
+            "observed_at": "2027-01-01T03:57:47+00:00"
           },
           {
             "id": "wiki",
@@ -259,19 +341,19 @@
             "weight": 20,
             "detail": "「中華民國中央銀行」2026-12-30 約 1.07 倍於前七日均值",
             "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-            "observed_at": "2027-01-01T03:50:24+00:00"
+            "observed_at": "2027-01-01T03:57:48+00:00"
           },
           {
             "id": "deadline",
             "label": "發布臨近",
-            "value": null,
+            "value": 0,
             "weight": 20,
-            "detail": "未有可確認的發布時刻",
+            "detail": "離截止約 1812 小時",
             "source_url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
-            "observed_at": "2027-01-01T03:50:30+00:00"
+            "observed_at": "2027-01-01T03:58:03+00:00"
           }
         ],
-        "measured_at": "2027-01-01T03:50:30+00:00"
+        "measured_at": "2027-01-01T03:58:03+00:00"
       }
     },
     {
@@ -399,16 +481,16 @@
       "result": null,
       "forecast": {
         "probabilities": {
-          "up": 42,
-          "flat": 35,
-          "down": 23
+          "up": 35,
+          "flat": 34,
+          "down": 31
         },
         "factors": [
           {
-            "evidence_id": "component_0",
+            "evidence_id": "trend",
             "outcome": "up",
             "impact": "支持",
-            "observation": "2026-11 · 2.89％，前期 2.56％"
+            "observation": "4.25％ → 3.53％ → 3.36％ → 3.40％ → 3.74％ → 3.68％"
           },
           {
             "evidence_id": "component_1",
@@ -417,17 +499,22 @@
             "observation": "2026-11 · 13.92％，前期 20.45％"
           },
           {
-            "evidence_id": "trend",
+            "evidence_id": "frequency",
             "outcome": "flat",
             "impact": "不確定",
-            "observation": "4.25％ → 3.53％ → 3.36％ → 3.40％ → 3.74％ → 3.68％"
+            "observation": "上升 35.9％ · 持平 33.3％ · 下降 30.8％"
           }
         ],
-        "model": "qwen3.5:9b-vibe-64k",
-        "issued_at": "2027-01-01T03:50:49+00:00",
-        "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+        "raw_scores": {
+          "up": 35,
+          "flat": 34,
+          "down": 31
+        },
+        "model": "Qwen3-4B-Q4_K_M",
+        "issued_at": "2027-01-01T03:59:54+00:00",
+        "evidence_cutoff": "2027-01-01T03:58:03+00:00",
         "version": 4,
-        "provider": "ollama",
+        "provider": "llama",
         "issue_deadline": "2027-01-13T21:30:00+08:00",
         "evidence": [
           {
@@ -463,19 +550,20 @@
         ],
         "reference": "3.68％",
         "source_fetched_at": {
-          "dgbas_cpi": "2027-01-01T03:50:30+00:00",
-          "dgbas_news": "2027-01-01T03:50:22+00:00",
-          "cbc_rates": "2027-01-01T03:50:20+00:00",
-          "cbc_news": "2027-01-01T03:50:29+00:00",
-          "cbc_calendar": "2027-01-01T03:50:21+00:00",
-          "tw_trade": "2027-01-01T03:50:22+00:00",
-          "bls_series": "2027-01-01T03:50:22+00:00",
-          "fed_news": "2027-01-01T03:50:22+00:00",
-          "fed_calendar": "2027-01-01T03:50:22+00:00",
-          "bea_news": "2027-01-01T03:50:23+00:00",
-          "gdelt": "2027-01-01T03:50:23+00:00",
-          "google_trends": "2027-01-01T03:50:23+00:00",
-          "wiki_attention": "2027-01-01T03:50:24+00:00"
+          "dgbas_cpi": "2027-01-01T03:58:03+00:00",
+          "dgbas_news": "2027-01-01T03:57:46+00:00",
+          "dgbas_calendar": "2027-01-01T03:57:48+00:00",
+          "cbc_rates": "2027-01-01T03:57:44+00:00",
+          "cbc_news": "2027-01-01T03:57:52+00:00",
+          "cbc_calendar": "2027-01-01T03:57:45+00:00",
+          "tw_trade": "2027-01-01T03:57:47+00:00",
+          "bls_series": "2027-01-01T03:57:46+00:00",
+          "fed_news": "2027-01-01T03:57:47+00:00",
+          "fed_calendar": "2027-01-01T03:57:47+00:00",
+          "bea_news": "2027-01-01T03:57:47+00:00",
+          "gdelt": "2027-01-01T03:57:47+00:00",
+          "google_trends": "2027-01-01T03:57:47+00:00",
+          "wiki_attention": "2027-01-01T03:57:48+00:00"
         },
         "evidence_fingerprint": "5cc52ce47e310ce0552ff03635247171d64d545488569d394d3084f43ae6578d"
       },
@@ -562,6 +650,94 @@
             "wiki_attention": "2027-01-01T03:50:24+00:00"
           },
           "evidence_fingerprint": "5cc52ce47e310ce0552ff03635247171d64d545488569d394d3084f43ae6578d"
+        },
+        {
+          "probabilities": {
+            "up": 35,
+            "flat": 34,
+            "down": 31
+          },
+          "factors": [
+            {
+              "evidence_id": "trend",
+              "outcome": "up",
+              "impact": "支持",
+              "observation": "4.25％ → 3.53％ → 3.36％ → 3.40％ → 3.74％ → 3.68％"
+            },
+            {
+              "evidence_id": "component_1",
+              "outcome": "down",
+              "impact": "反對",
+              "observation": "2026-11 · 13.92％，前期 20.45％"
+            },
+            {
+              "evidence_id": "frequency",
+              "outcome": "flat",
+              "impact": "不確定",
+              "observation": "上升 35.9％ · 持平 33.3％ · 下降 30.8％"
+            }
+          ],
+          "raw_scores": {
+            "up": 35,
+            "flat": 34,
+            "down": 31
+          },
+          "model": "Qwen3-4B-Q4_K_M",
+          "issued_at": "2027-01-01T03:59:54+00:00",
+          "evidence_cutoff": "2027-01-01T03:58:03+00:00",
+          "version": 4,
+          "provider": "llama",
+          "issue_deadline": "2027-01-13T21:30:00+08:00",
+          "evidence": [
+            {
+              "id": "latest",
+              "title": "最新 美國 CPI 年增率",
+              "value": "2026-11 · 3.68％",
+              "url": "https://www.bls.gov/cpi/"
+            },
+            {
+              "id": "trend",
+              "title": "近六期變化",
+              "value": "4.25％ → 3.53％ → 3.36％ → 3.40％ → 3.74％ → 3.68％",
+              "url": "https://www.bls.gov/cpi/"
+            },
+            {
+              "id": "frequency",
+              "title": "近三年方向分布",
+              "value": "上升 35.9％ · 持平 33.3％ · 下降 30.8％",
+              "url": "https://www.bls.gov/cpi/"
+            },
+            {
+              "id": "component_0",
+              "title": "核心 CPI年增率",
+              "value": "2026-11 · 2.89％，前期 2.56％",
+              "url": "https://www.bls.gov/cpi/"
+            },
+            {
+              "id": "component_1",
+              "title": "能源 CPI年增率",
+              "value": "2026-11 · 13.92％，前期 20.45％",
+              "url": "https://www.bls.gov/cpi/"
+            }
+          ],
+          "reference": "3.68％",
+          "source_fetched_at": {
+            "dgbas_cpi": "2027-01-01T03:58:03+00:00",
+            "dgbas_news": "2027-01-01T03:57:46+00:00",
+            "dgbas_calendar": "2027-01-01T03:57:48+00:00",
+            "cbc_rates": "2027-01-01T03:57:44+00:00",
+            "cbc_news": "2027-01-01T03:57:52+00:00",
+            "cbc_calendar": "2027-01-01T03:57:45+00:00",
+            "tw_trade": "2027-01-01T03:57:47+00:00",
+            "bls_series": "2027-01-01T03:57:46+00:00",
+            "fed_news": "2027-01-01T03:57:47+00:00",
+            "fed_calendar": "2027-01-01T03:57:47+00:00",
+            "bea_news": "2027-01-01T03:57:47+00:00",
+            "gdelt": "2027-01-01T03:57:47+00:00",
+            "google_trends": "2027-01-01T03:57:47+00:00",
+            "wiki_attention": "2027-01-01T03:57:48+00:00"
+          },
+          "evidence_fingerprint": "5cc52ce47e310ce0552ff03635247171d64d545488569d394d3084f43ae6578d"
         }
       ],
       "heat": {
@@ -575,7 +751,7 @@
             "weight": 35,
             "detail": "未取得相符的熱門榜數字",
             "source_url": "https://trends.google.com/trending?geo=TW",
-            "observed_at": "2027-01-01T03:50:23+00:00"
+            "observed_at": "2027-01-01T03:57:47+00:00"
           },
           {
             "id": "media",
@@ -584,7 +760,7 @@
             "weight": 25,
             "detail": "取樣中未找到可可靠比對的網域",
             "source_url": "https://www.gdeltproject.org/",
-            "observed_at": "2027-01-01T03:50:23+00:00"
+            "observed_at": "2027-01-01T03:57:47+00:00"
           },
           {
             "id": "wiki",
@@ -593,7 +769,7 @@
             "weight": 20,
             "detail": "「消費者物價指數」2026-12-30 約 1.25 倍於前七日均值",
             "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-            "observed_at": "2027-01-01T03:50:24+00:00"
+            "observed_at": "2027-01-01T03:57:48+00:00"
           },
           {
             "id": "deadline",
@@ -602,10 +778,10 @@
             "weight": 20,
             "detail": "離截止約 298 小時",
             "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-            "observed_at": "2027-01-01T03:50:30+00:00"
+            "observed_at": "2027-01-01T03:58:03+00:00"
           }
         ],
-        "measured_at": "2027-01-01T03:50:30+00:00"
+        "measured_at": "2027-01-01T03:58:03+00:00"
       }
     },
     {
@@ -727,35 +903,40 @@
       "result": null,
       "forecast": {
         "probabilities": {
-          "up": 35,
+          "up": 33,
           "flat": 30,
-          "down": 35
+          "down": 37
         },
         "factors": [
           {
-            "evidence_id": "payroll",
+            "evidence_id": "trend",
             "outcome": "up",
             "impact": "支持",
-            "observation": "2026-11 · -6 千人"
-          },
-          {
-            "evidence_id": "trend",
-            "outcome": "flat",
-            "impact": "不確定",
             "observation": "4.20％ → 4.10％ → 4.10％ → 4.20％ → 4.10％ → 4.00％"
           },
           {
             "evidence_id": "frequency",
-            "outcome": "up",
-            "impact": "支持",
+            "outcome": "down",
+            "impact": "反對",
             "observation": "上升 33.3％ · 持平 30.8％ · 下降 35.9％"
+          },
+          {
+            "evidence_id": "payroll",
+            "outcome": "flat",
+            "impact": "不確定",
+            "observation": "2026-11 · -6 千人"
           }
         ],
-        "model": "qwen3.5:9b-vibe-64k",
-        "issued_at": "2027-01-01T03:50:54+00:00",
-        "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+        "raw_scores": {
+          "up": 33,
+          "flat": 30,
+          "down": 37
+        },
+        "model": "Qwen3-4B-Q4_K_M",
+        "issued_at": "2027-01-01T04:00:44+00:00",
+        "evidence_cutoff": "2027-01-01T03:58:03+00:00",
         "version": 4,
-        "provider": "ollama",
+        "provider": "llama",
         "issue_deadline": "2027-01-08T21:30:00+08:00",
         "evidence": [
           {
@@ -785,19 +966,20 @@
         ],
         "reference": "4.00％",
         "source_fetched_at": {
-          "dgbas_cpi": "2027-01-01T03:50:30+00:00",
-          "dgbas_news": "2027-01-01T03:50:22+00:00",
-          "cbc_rates": "2027-01-01T03:50:20+00:00",
-          "cbc_news": "2027-01-01T03:50:29+00:00",
-          "cbc_calendar": "2027-01-01T03:50:21+00:00",
-          "tw_trade": "2027-01-01T03:50:22+00:00",
-          "bls_series": "2027-01-01T03:50:22+00:00",
-          "fed_news": "2027-01-01T03:50:22+00:00",
-          "fed_calendar": "2027-01-01T03:50:22+00:00",
-          "bea_news": "2027-01-01T03:50:23+00:00",
-          "gdelt": "2027-01-01T03:50:23+00:00",
-          "google_trends": "2027-01-01T03:50:23+00:00",
-          "wiki_attention": "2027-01-01T03:50:24+00:00"
+          "dgbas_cpi": "2027-01-01T03:58:03+00:00",
+          "dgbas_news": "2027-01-01T03:57:46+00:00",
+          "dgbas_calendar": "2027-01-01T03:57:48+00:00",
+          "cbc_rates": "2027-01-01T03:57:44+00:00",
+          "cbc_news": "2027-01-01T03:57:52+00:00",
+          "cbc_calendar": "2027-01-01T03:57:45+00:00",
+          "tw_trade": "2027-01-01T03:57:47+00:00",
+          "bls_series": "2027-01-01T03:57:46+00:00",
+          "fed_news": "2027-01-01T03:57:47+00:00",
+          "fed_calendar": "2027-01-01T03:57:47+00:00",
+          "bea_news": "2027-01-01T03:57:47+00:00",
+          "gdelt": "2027-01-01T03:57:47+00:00",
+          "google_trends": "2027-01-01T03:57:47+00:00",
+          "wiki_attention": "2027-01-01T03:57:48+00:00"
         },
         "evidence_fingerprint": "8c3683ed97a85ef8562c43c7a31bfa3f7978a6c5dd45d0b260532ee851378e1b"
       },
@@ -878,6 +1060,88 @@
             "wiki_attention": "2027-01-01T03:50:24+00:00"
           },
           "evidence_fingerprint": "8c3683ed97a85ef8562c43c7a31bfa3f7978a6c5dd45d0b260532ee851378e1b"
+        },
+        {
+          "probabilities": {
+            "up": 33,
+            "flat": 30,
+            "down": 37
+          },
+          "factors": [
+            {
+              "evidence_id": "trend",
+              "outcome": "up",
+              "impact": "支持",
+              "observation": "4.20％ → 4.10％ → 4.10％ → 4.20％ → 4.10％ → 4.00％"
+            },
+            {
+              "evidence_id": "frequency",
+              "outcome": "down",
+              "impact": "反對",
+              "observation": "上升 33.3％ · 持平 30.8％ · 下降 35.9％"
+            },
+            {
+              "evidence_id": "payroll",
+              "outcome": "flat",
+              "impact": "不確定",
+              "observation": "2026-11 · -6 千人"
+            }
+          ],
+          "raw_scores": {
+            "up": 33,
+            "flat": 30,
+            "down": 37
+          },
+          "model": "Qwen3-4B-Q4_K_M",
+          "issued_at": "2027-01-01T04:00:44+00:00",
+          "evidence_cutoff": "2027-01-01T03:58:03+00:00",
+          "version": 4,
+          "provider": "llama",
+          "issue_deadline": "2027-01-08T21:30:00+08:00",
+          "evidence": [
+            {
+              "id": "latest",
+              "title": "最新 美國失業率",
+              "value": "2026-11 · 4.00％",
+              "url": "https://www.bls.gov/cps/"
+            },
+            {
+              "id": "trend",
+              "title": "近六期變化",
+              "value": "4.20％ → 4.10％ → 4.10％ → 4.20％ → 4.10％ → 4.00％",
+              "url": "https://www.bls.gov/cps/"
+            },
+            {
+              "id": "frequency",
+              "title": "近三年方向分布",
+              "value": "上升 33.3％ · 持平 30.8％ · 下降 35.9％",
+              "url": "https://www.bls.gov/cps/"
+            },
+            {
+              "id": "payroll",
+              "title": "非農就業月變動",
+              "value": "2026-11 · -6 千人",
+              "url": "https://www.bls.gov/ces/"
+            }
+          ],
+          "reference": "4.00％",
+          "source_fetched_at": {
+            "dgbas_cpi": "2027-01-01T03:58:03+00:00",
+            "dgbas_news": "2027-01-01T03:57:46+00:00",
+            "dgbas_calendar": "2027-01-01T03:57:48+00:00",
+            "cbc_rates": "2027-01-01T03:57:44+00:00",
+            "cbc_news": "2027-01-01T03:57:52+00:00",
+            "cbc_calendar": "2027-01-01T03:57:45+00:00",
+            "tw_trade": "2027-01-01T03:57:47+00:00",
+            "bls_series": "2027-01-01T03:57:46+00:00",
+            "fed_news": "2027-01-01T03:57:47+00:00",
+            "fed_calendar": "2027-01-01T03:57:47+00:00",
+            "bea_news": "2027-01-01T03:57:47+00:00",
+            "gdelt": "2027-01-01T03:57:47+00:00",
+            "google_trends": "2027-01-01T03:57:47+00:00",
+            "wiki_attention": "2027-01-01T03:57:48+00:00"
+          },
+          "evidence_fingerprint": "8c3683ed97a85ef8562c43c7a31bfa3f7978a6c5dd45d0b260532ee851378e1b"
         }
       ],
       "heat": {
@@ -891,7 +1155,7 @@
             "weight": 35,
             "detail": "未取得相符的熱門榜數字",
             "source_url": "https://trends.google.com/trending?geo=TW",
-            "observed_at": "2027-01-01T03:50:23+00:00"
+            "observed_at": "2027-01-01T03:57:47+00:00"
           },
           {
             "id": "media",
@@ -900,7 +1164,7 @@
             "weight": 25,
             "detail": "取樣中未找到可可靠比對的網域",
             "source_url": "https://www.gdeltproject.org/",
-            "observed_at": "2027-01-01T03:50:23+00:00"
+            "observed_at": "2027-01-01T03:57:47+00:00"
           },
           {
             "id": "wiki",
@@ -909,7 +1173,7 @@
             "weight": 20,
             "detail": "「失業率」2026-12-30 約 0.93 倍於前七日均值",
             "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-            "observed_at": "2027-01-01T03:50:24+00:00"
+            "observed_at": "2027-01-01T03:57:48+00:00"
           },
           {
             "id": "deadline",
@@ -918,10 +1182,10 @@
             "weight": 20,
             "detail": "離截止約 178 小時",
             "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-            "observed_at": "2027-01-01T03:50:30+00:00"
+            "observed_at": "2027-01-01T03:58:03+00:00"
           }
         ],
-        "measured_at": "2027-01-01T03:50:30+00:00"
+        "measured_at": "2027-01-01T03:58:03+00:00"
       }
     },
     {
@@ -932,7 +1196,7 @@
       "period": "2026-12",
       "date": "2027-01-08T16:00:00+08:00",
       "date_basis": "官方新聞稿核對",
-      "calendar_url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236918/news11511.pdf#page=6",
+      "calendar_url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236918/news11511.pdf",
       "resolution": "比較 2026-12 與 2026-11 的指標。變動達正負 0.10 個百分點分別視為上升或下降，中間區間為大致持平。以指定資料源的首次公布值判定。",
       "reference": "2.53％",
       "reference_period": "2026-11",
@@ -1055,35 +1319,40 @@
       "result": null,
       "forecast": {
         "probabilities": {
-          "up": 42,
-          "flat": 35,
-          "down": 23
+          "up": 41,
+          "flat": 12,
+          "down": 47
         },
         "factors": [
           {
-            "evidence_id": "component_0",
+            "evidence_id": "latest",
             "outcome": "up",
-            "impact": "支持",
-            "observation": "2026-11 · 2.48％，前期 2.06％"
-          },
-          {
-            "evidence_id": "component_2",
-            "outcome": "up",
-            "impact": "支持",
-            "observation": "2026-11 · 4.68％，前期 4.35％"
-          },
-          {
-            "evidence_id": "component_1",
-            "outcome": "flat",
             "impact": "不確定",
-            "observation": "2026-11 · 2.12％，前期 2.10％"
+            "observation": "2026-11 · 2.53％"
+          },
+          {
+            "evidence_id": "trend",
+            "outcome": "up",
+            "impact": "反對",
+            "observation": "2.56％ → 2.52％ → 2.05％ → 2.76％ → 2.35％ → 2.53％"
+          },
+          {
+            "evidence_id": "frequency",
+            "outcome": "up",
+            "impact": "支持",
+            "observation": "上升 41.0％ · 持平 12.8％ · 下降 46.2％"
           }
         ],
-        "model": "qwen3.5:9b-vibe-64k",
-        "issued_at": "2027-01-01T03:50:59+00:00",
-        "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+        "raw_scores": {
+          "up": 41,
+          "flat": 12,
+          "down": 47
+        },
+        "model": "Qwen3-4B-Q4_K_M",
+        "issued_at": "2027-01-01T04:01:49+00:00",
+        "evidence_cutoff": "2027-01-01T03:58:03+00:00",
         "version": 4,
-        "provider": "ollama",
+        "provider": "llama",
         "issue_deadline": "2027-01-08T16:00:00+08:00",
         "evidence": [
           {
@@ -1125,19 +1394,20 @@
         ],
         "reference": "2.53％",
         "source_fetched_at": {
-          "dgbas_cpi": "2027-01-01T03:50:30+00:00",
-          "dgbas_news": "2027-01-01T03:50:22+00:00",
-          "cbc_rates": "2027-01-01T03:50:20+00:00",
-          "cbc_news": "2027-01-01T03:50:29+00:00",
-          "cbc_calendar": "2027-01-01T03:50:21+00:00",
-          "tw_trade": "2027-01-01T03:50:22+00:00",
-          "bls_series": "2027-01-01T03:50:22+00:00",
-          "fed_news": "2027-01-01T03:50:22+00:00",
-          "fed_calendar": "2027-01-01T03:50:22+00:00",
-          "bea_news": "2027-01-01T03:50:23+00:00",
-          "gdelt": "2027-01-01T03:50:23+00:00",
-          "google_trends": "2027-01-01T03:50:23+00:00",
-          "wiki_attention": "2027-01-01T03:50:24+00:00"
+          "dgbas_cpi": "2027-01-01T03:58:03+00:00",
+          "dgbas_news": "2027-01-01T03:57:46+00:00",
+          "dgbas_calendar": "2027-01-01T03:57:48+00:00",
+          "cbc_rates": "2027-01-01T03:57:44+00:00",
+          "cbc_news": "2027-01-01T03:57:52+00:00",
+          "cbc_calendar": "2027-01-01T03:57:45+00:00",
+          "tw_trade": "2027-01-01T03:57:47+00:00",
+          "bls_series": "2027-01-01T03:57:46+00:00",
+          "fed_news": "2027-01-01T03:57:47+00:00",
+          "fed_calendar": "2027-01-01T03:57:47+00:00",
+          "bea_news": "2027-01-01T03:57:47+00:00",
+          "gdelt": "2027-01-01T03:57:47+00:00",
+          "google_trends": "2027-01-01T03:57:47+00:00",
+          "wiki_attention": "2027-01-01T03:57:48+00:00"
         },
         "evidence_fingerprint": "e2749baee257402077f3ecd9ce75160cc81bc4132f68d5ec7cc5b3ee1e2f1a6e"
       },
@@ -1230,6 +1500,100 @@
             "wiki_attention": "2027-01-01T03:50:24+00:00"
           },
           "evidence_fingerprint": "e2749baee257402077f3ecd9ce75160cc81bc4132f68d5ec7cc5b3ee1e2f1a6e"
+        },
+        {
+          "probabilities": {
+            "up": 41,
+            "flat": 12,
+            "down": 47
+          },
+          "factors": [
+            {
+              "evidence_id": "latest",
+              "outcome": "up",
+              "impact": "不確定",
+              "observation": "2026-11 · 2.53％"
+            },
+            {
+              "evidence_id": "trend",
+              "outcome": "up",
+              "impact": "反對",
+              "observation": "2.56％ → 2.52％ → 2.05％ → 2.76％ → 2.35％ → 2.53％"
+            },
+            {
+              "evidence_id": "frequency",
+              "outcome": "up",
+              "impact": "支持",
+              "observation": "上升 41.0％ · 持平 12.8％ · 下降 46.2％"
+            }
+          ],
+          "raw_scores": {
+            "up": 41,
+            "flat": 12,
+            "down": 47
+          },
+          "model": "Qwen3-4B-Q4_K_M",
+          "issued_at": "2027-01-01T04:01:49+00:00",
+          "evidence_cutoff": "2027-01-01T03:58:03+00:00",
+          "version": 4,
+          "provider": "llama",
+          "issue_deadline": "2027-01-08T16:00:00+08:00",
+          "evidence": [
+            {
+              "id": "latest",
+              "title": "最新 臺灣 CPI 年增率",
+              "value": "2026-11 · 2.53％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "trend",
+              "title": "近六期變化",
+              "value": "2.56％ → 2.52％ → 2.05％ → 2.76％ → 2.35％ → 2.53％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "frequency",
+              "title": "近三年方向分布",
+              "value": "上升 41.0％ · 持平 12.8％ · 下降 46.2％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "component_0",
+              "title": "食物類年增率",
+              "value": "2026-11 · 2.48％，前期 2.06％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "component_1",
+              "title": "居住類年增率",
+              "value": "2026-11 · 2.12％，前期 2.10％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "component_2",
+              "title": "交通及通訊類年增率",
+              "value": "2026-11 · 4.68％，前期 4.35％",
+              "url": "https://data.gov.tw/dataset/9158"
+            }
+          ],
+          "reference": "2.53％",
+          "source_fetched_at": {
+            "dgbas_cpi": "2027-01-01T03:58:03+00:00",
+            "dgbas_news": "2027-01-01T03:57:46+00:00",
+            "dgbas_calendar": "2027-01-01T03:57:48+00:00",
+            "cbc_rates": "2027-01-01T03:57:44+00:00",
+            "cbc_news": "2027-01-01T03:57:52+00:00",
+            "cbc_calendar": "2027-01-01T03:57:45+00:00",
+            "tw_trade": "2027-01-01T03:57:47+00:00",
+            "bls_series": "2027-01-01T03:57:46+00:00",
+            "fed_news": "2027-01-01T03:57:47+00:00",
+            "fed_calendar": "2027-01-01T03:57:47+00:00",
+            "bea_news": "2027-01-01T03:57:47+00:00",
+            "gdelt": "2027-01-01T03:57:47+00:00",
+            "google_trends": "2027-01-01T03:57:47+00:00",
+            "wiki_attention": "2027-01-01T03:57:48+00:00"
+          },
+          "evidence_fingerprint": "e2749baee257402077f3ecd9ce75160cc81bc4132f68d5ec7cc5b3ee1e2f1a6e"
         }
       ],
       "heat": {
@@ -1243,7 +1607,7 @@
             "weight": 35,
             "detail": "未取得相符的熱門榜數字",
             "source_url": "https://trends.google.com/trending?geo=TW",
-            "observed_at": "2027-01-01T03:50:23+00:00"
+            "observed_at": "2027-01-01T03:57:47+00:00"
           },
           {
             "id": "media",
@@ -1252,7 +1616,7 @@
             "weight": 25,
             "detail": "取樣中未找到可可靠比對的網域",
             "source_url": "https://www.gdeltproject.org/",
-            "observed_at": "2027-01-01T03:50:23+00:00"
+            "observed_at": "2027-01-01T03:57:47+00:00"
           },
           {
             "id": "wiki",
@@ -1261,7 +1625,7 @@
             "weight": 20,
             "detail": "「消費者物價指數」2026-12-30 約 1.25 倍於前七日均值",
             "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-            "observed_at": "2027-01-01T03:50:24+00:00"
+            "observed_at": "2027-01-01T03:57:48+00:00"
           },
           {
             "id": "deadline",
@@ -1269,11 +1633,11 @@
             "value": 0,
             "weight": 20,
             "detail": "離截止約 172 小時",
-            "source_url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236918/news11511.pdf#page=6",
-            "observed_at": "2027-01-01T03:50:30+00:00"
+            "source_url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236918/news11511.pdf",
+            "observed_at": "2027-01-01T03:58:03+00:00"
           }
         ],
-        "measured_at": "2027-01-01T03:50:30+00:00"
+        "measured_at": "2027-01-01T03:58:03+00:00"
       }
     }
   ],
@@ -1284,80 +1648,80 @@
       "name": "主計總處 CPI",
       "url": "https://data.gov.tw/dataset/9158",
       "license": "https://data.gov.tw/license",
-      "last_success": "2027-01-01T03:50:30+00:00",
+      "last_success": "2027-01-01T03:58:03+00:00",
       "state": "ok",
       "rows": 668,
-      "checked_at": "2027-01-01T03:50:30+00:00"
+      "checked_at": "2027-01-01T03:58:03+00:00"
     },
     {
       "id": "dgbas_news",
       "name": "主計總處新聞稿",
       "url": "https://www.dgbas.gov.tw/cp.aspx?n=3744&s=1196",
       "license": "https://www.dgbas.gov.tw/cp.aspx?n=3605&s=553",
-      "last_success": "2027-01-01T03:50:22+00:00",
+      "last_success": "2027-01-01T03:57:46+00:00",
       "state": "ok",
       "rows": 35,
-      "checked_at": "2027-01-01T03:50:22+00:00"
+      "checked_at": "2027-01-01T03:57:46+00:00"
     },
     {
       "id": "dgbas_calendar",
       "name": "主計總處 CPI 發布日曆",
       "url": "https://www.stat.gov.tw/News_NoticeCalendar.aspx?n=3717",
       "license": "https://www.dgbas.gov.tw/cp.aspx?n=3605&s=553",
-      "last_success": null,
-      "state": "failed",
-      "error": "no authoritative next CPI date found in current releases",
-      "checked_at": "2027-01-01T03:50:22+00:00"
+      "last_success": "2027-01-01T03:57:48+00:00",
+      "state": "ok",
+      "rows": 1,
+      "checked_at": "2027-01-01T03:57:48+00:00"
     },
     {
       "id": "cbc_rates",
       "name": "臺灣央行利率",
       "url": "https://data.gov.tw/dataset/10783",
       "license": "https://data.gov.tw/license",
-      "last_success": "2027-01-01T03:50:20+00:00",
+      "last_success": "2027-01-01T03:57:44+00:00",
       "state": "ok",
       "rows": 77,
-      "checked_at": "2027-01-01T03:50:20+00:00"
+      "checked_at": "2027-01-01T03:57:44+00:00"
     },
     {
       "id": "cbc_news",
       "name": "臺灣央行決議",
       "url": "https://www.cbc.gov.tw/tw/np-357-1.html",
       "license": "https://www.cbc.gov.tw/en/cp-958-40419-F8209-2.html",
-      "last_success": "2027-01-01T03:50:29+00:00",
+      "last_success": "2027-01-01T03:57:52+00:00",
       "state": "ok",
       "rows": 12,
-      "checked_at": "2027-01-01T03:50:29+00:00"
+      "checked_at": "2027-01-01T03:57:52+00:00"
     },
     {
       "id": "cbc_calendar",
       "name": "臺灣央行會議日曆",
       "url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
       "license": "https://www.cbc.gov.tw/en/cp-958-40419-F8209-2.html",
-      "last_success": "2027-01-01T03:50:21+00:00",
+      "last_success": "2027-01-01T03:57:45+00:00",
       "state": "ok",
       "rows": 4,
-      "checked_at": "2027-01-01T03:50:21+00:00"
+      "checked_at": "2027-01-01T03:57:45+00:00"
     },
     {
       "id": "tw_trade",
       "name": "財政部進出口貿易值",
       "url": "https://data.gov.tw/dataset/8378",
       "license": "https://data.gov.tw/license",
-      "last_success": "2027-01-01T03:50:22+00:00",
+      "last_success": "2027-01-01T03:57:47+00:00",
       "state": "ok",
       "rows": 25,
-      "checked_at": "2027-01-01T03:50:22+00:00"
+      "checked_at": "2027-01-01T03:57:47+00:00"
     },
     {
       "id": "bls_series",
       "name": "美國勞工統計局 CPI、失業率、非農",
       "url": "https://www.bls.gov/developers/",
       "license": "https://www.bls.gov/opub/copyright-information.htm",
-      "last_success": "2027-01-01T03:50:22+00:00",
+      "last_success": "2027-01-01T03:57:46+00:00",
       "state": "ok",
       "rows": 531,
-      "checked_at": "2027-01-01T03:50:22+00:00"
+      "checked_at": "2027-01-01T03:57:46+00:00"
     },
     {
       "id": "bls_calendar",
@@ -1367,67 +1731,67 @@
       "last_success": null,
       "state": "failed",
       "error": "HTTP 403",
-      "checked_at": "2027-01-01T03:50:22+00:00"
+      "checked_at": "2027-01-01T03:57:47+00:00"
     },
     {
       "id": "fed_news",
       "name": "聯準會貨幣政策公告",
       "url": "https://www.federalreserve.gov/feeds/feeds.htm",
       "license": "https://www.federalreserve.gov/disclaimer.htm",
-      "last_success": "2027-01-01T03:50:22+00:00",
+      "last_success": "2027-01-01T03:57:47+00:00",
       "state": "ok",
       "rows": 15,
-      "checked_at": "2027-01-01T03:50:22+00:00"
+      "checked_at": "2027-01-01T03:57:47+00:00"
     },
     {
       "id": "fed_calendar",
       "name": "聯準會 2027 FOMC 日曆",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "license": "https://www.federalreserve.gov/disclaimer.htm",
-      "last_success": "2027-01-01T03:50:22+00:00",
+      "last_success": "2027-01-01T03:57:47+00:00",
       "state": "ok",
       "rows": 8,
-      "checked_at": "2027-01-01T03:50:22+00:00"
+      "checked_at": "2027-01-01T03:57:47+00:00"
     },
     {
       "id": "bea_news",
       "name": "美國經濟分析局公告",
       "url": "https://www.bea.gov/resources/for-developers",
       "license": "https://www.bea.gov/help/faq/145",
-      "last_success": "2027-01-01T03:50:23+00:00",
+      "last_success": "2027-01-01T03:57:47+00:00",
       "state": "ok",
       "rows": 35,
-      "checked_at": "2027-01-01T03:50:23+00:00"
+      "checked_at": "2027-01-01T03:57:47+00:00"
     },
     {
       "id": "gdelt",
       "name": "GDELT 臺灣新聞線索",
       "url": "https://www.gdeltproject.org/",
       "license": "https://www.gdeltproject.org/about.html#termsofuse",
-      "last_success": "2027-01-01T03:50:23+00:00",
+      "last_success": "2027-01-01T03:57:47+00:00",
       "state": "ok",
       "rows": 3,
-      "checked_at": "2027-01-01T03:50:23+00:00"
+      "checked_at": "2027-01-01T03:57:47+00:00"
     },
     {
       "id": "google_trends",
       "name": "Google 臺灣熱搜 RSS",
       "url": "https://trends.google.com/trending?geo=TW",
       "license": "https://support.google.com/trends/answer/4365538",
-      "last_success": "2027-01-01T03:50:23+00:00",
+      "last_success": "2027-01-01T03:57:47+00:00",
       "state": "ok",
       "rows": 10,
-      "checked_at": "2027-01-01T03:50:23+00:00"
+      "checked_at": "2027-01-01T03:57:47+00:00"
     },
     {
       "id": "wiki_attention",
       "name": "Wikimedia 中文主題閱讀量",
       "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
       "license": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-      "last_success": "2027-01-01T03:50:24+00:00",
+      "last_success": "2027-01-01T03:57:48+00:00",
       "state": "ok",
       "rows": 36,
-      "checked_at": "2027-01-01T03:50:24+00:00"
+      "checked_at": "2027-01-01T03:57:48+00:00"
     }
   ],
   "updates": [
