@@ -210,16 +210,20 @@ function renderHeat(heat) {
 function setup(data) {
   document.querySelector("#snapshot-time").textContent = "資料快照 · " + localTime(data.generated_at);
   const events = document.querySelector("#event-list");
+  const minimumHeat = document.querySelector("#event-heat");
   const order = document.querySelector("#event-order");
   let region = "全部";
   function show() {
-    const selected = data.events.filter(event => region === "全部" || event.region === region);
+    const selected = data.events.filter(event => (
+      (region === "全部" || event.region === region) &&
+      (minimumHeat.value === "" || (event.heat?.score ?? -1) >= Number(minimumHeat.value))
+    ));
     const byDate = (a, b) => (a.lock_at || "9999").localeCompare(b.lock_at || "9999");
     selected.sort(order.value === "heat" ? (a, b) =>
       (b.heat?.score ?? -1) - (a.heat?.score ?? -1) ||
       (b.heat?.coverage ?? 0) - (a.heat?.coverage ?? 0) || byDate(a, b) : byDate);
     events.replaceChildren(...selected.map((event, i) => renderEvent(event, i === 0)));
-    if (!selected.length) events.append(node("p", "muted", "暫無事件"));
+    if (!selected.length) events.append(node("p", "muted", "沒有符合目前篩選的事件"));
   }
 
   const filters = [...document.querySelectorAll("[data-region]")];
@@ -228,6 +232,7 @@ function setup(data) {
     region = button.dataset.region;
     show();
   }));
+  minimumHeat.addEventListener("change", show);
   order.addEventListener("change", show);
   show();
   const archive = document.querySelector("#archive-list");

@@ -36,6 +36,7 @@ h3 { font-size: 1.05rem; }
 .timestamp { margin: 0; white-space: nowrap; }
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; margin: 16px 0 13px; }
 .filters { display: flex; gap: 8px; }
+.event-controls { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .order { font-size: .85rem; color: var(--muted); display: flex; align-items: center; gap: 7px; }
 .order select { font: inherit; color: var(--ink); background: var(--white); border: 1px solid var(--line); border-radius: 3px; padding: 4px 7px; }
 .filters button { background: transparent; border: 1px solid var(--line); color: var(--muted); border-radius: 3px; cursor: pointer; padding: 4px 13px; font-size: .85rem; }

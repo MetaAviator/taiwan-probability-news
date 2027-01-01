@@ -34,9 +34,16 @@
           <button type="button" data-region="臺灣" aria-pressed="false">臺灣</button>
           <button type="button" data-region="美國" aria-pressed="false">美國</button>
         </div>
-        <label class="order" for="event-order">排序
-          <select id="event-order"><option value="heat">熱門優先</option><option value="date">發布時間</option></select>
-        </label>
+        <div class="event-controls">
+          <label class="order" for="event-heat">熱度
+            <select id="event-heat">
+              <option value="">全部熱度</option><option value="25">25 分以上</option><option value="50">50 分以上</option>
+            </select>
+          </label>
+          <label class="order" for="event-order">排序
+            <select id="event-order"><option value="heat">熱門優先</option><option value="date">發布時間</option></select>
+          </label>
+        </div>
       </div>
       <div id="event-list" class="event-list"></div>
     </section>
