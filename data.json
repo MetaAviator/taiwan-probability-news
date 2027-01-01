@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:01:49+00:00",
+  "generated_at": "2027-01-01T15:44:47+00:00",
   "events": [
     {
       "id": "tw-rates-2027-03-18",
@@ -323,7 +323,7 @@
             "weight": 35,
             "detail": "未取得相符的熱門榜數字",
             "source_url": "https://trends.google.com/trending?geo=TW",
-            "observed_at": "2027-01-01T03:57:47+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "media",
@@ -332,7 +332,7 @@
             "weight": 25,
             "detail": "取樣中未找到可可靠比對的網域",
             "source_url": "https://www.gdeltproject.org/",
-            "observed_at": "2027-01-01T03:57:47+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "wiki",
@@ -341,19 +341,19 @@
             "weight": 20,
             "detail": "「中華民國中央銀行」2026-12-30 約 1.07 倍於前七日均值",
             "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-            "observed_at": "2027-01-01T03:57:48+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "deadline",
             "label": "發布臨近",
             "value": 0,
             "weight": 20,
-            "detail": "離截止約 1812 小時",
+            "detail": "離截止約 1800 小時",
             "source_url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
-            "observed_at": "2027-01-01T03:58:03+00:00"
+            "observed_at": "2027-01-01T15:44:47+00:00"
           }
         ],
-        "measured_at": "2027-01-01T03:58:03+00:00"
+        "measured_at": "2027-01-01T15:44:47+00:00"
       }
     },
     {
@@ -751,7 +751,7 @@
             "weight": 35,
             "detail": "未取得相符的熱門榜數字",
             "source_url": "https://trends.google.com/trending?geo=TW",
-            "observed_at": "2027-01-01T03:57:47+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "media",
@@ -760,7 +760,7 @@
             "weight": 25,
             "detail": "取樣中未找到可可靠比對的網域",
             "source_url": "https://www.gdeltproject.org/",
-            "observed_at": "2027-01-01T03:57:47+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "wiki",
@@ -769,19 +769,19 @@
             "weight": 20,
             "detail": "「消費者物價指數」2026-12-30 約 1.25 倍於前七日均值",
             "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-            "observed_at": "2027-01-01T03:57:48+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "deadline",
             "label": "發布臨近",
             "value": 0,
             "weight": 20,
-            "detail": "離截止約 298 小時",
+            "detail": "離截止約 286 小時",
             "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-            "observed_at": "2027-01-01T03:58:03+00:00"
+            "observed_at": "2027-01-01T15:44:47+00:00"
           }
         ],
-        "measured_at": "2027-01-01T03:58:03+00:00"
+        "measured_at": "2027-01-01T15:44:47+00:00"
       }
     },
     {
@@ -1145,7 +1145,7 @@
         }
       ],
       "heat": {
-        "score": 17,
+        "score": 18,
         "coverage": 40,
         "factors": [
           {
@@ -1155,7 +1155,7 @@
             "weight": 35,
             "detail": "未取得相符的熱門榜數字",
             "source_url": "https://trends.google.com/trending?geo=TW",
-            "observed_at": "2027-01-01T03:57:47+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "media",
@@ -1164,7 +1164,7 @@
             "weight": 25,
             "detail": "取樣中未找到可可靠比對的網域",
             "source_url": "https://www.gdeltproject.org/",
-            "observed_at": "2027-01-01T03:57:47+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "wiki",
@@ -1173,19 +1173,19 @@
             "weight": 20,
             "detail": "「失業率」2026-12-30 約 0.93 倍於前七日均值",
             "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-            "observed_at": "2027-01-01T03:57:48+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "deadline",
             "label": "發布臨近",
-            "value": 0,
+            "value": 1,
             "weight": 20,
-            "detail": "離截止約 178 小時",
+            "detail": "離截止約 166 小時",
             "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-            "observed_at": "2027-01-01T03:58:03+00:00"
+            "observed_at": "2027-01-01T15:44:47+00:00"
           }
         ],
-        "measured_at": "2027-01-01T03:58:03+00:00"
+        "measured_at": "2027-01-01T15:44:47+00:00"
       }
     },
     {
@@ -1597,7 +1597,7 @@
         }
       ],
       "heat": {
-        "score": 19,
+        "score": 21,
         "coverage": 40,
         "factors": [
           {
@@ -1607,7 +1607,7 @@
             "weight": 35,
             "detail": "未取得相符的熱門榜數字",
             "source_url": "https://trends.google.com/trending?geo=TW",
-            "observed_at": "2027-01-01T03:57:47+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "media",
@@ -1616,7 +1616,7 @@
             "weight": 25,
             "detail": "取樣中未找到可可靠比對的網域",
             "source_url": "https://www.gdeltproject.org/",
-            "observed_at": "2027-01-01T03:57:47+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "wiki",
@@ -1625,19 +1625,19 @@
             "weight": 20,
             "detail": "「消費者物價指數」2026-12-30 約 1.25 倍於前七日均值",
             "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-            "observed_at": "2027-01-01T03:57:48+00:00"
+            "observed_at": "2027-01-01T15:44:42+00:00"
           },
           {
             "id": "deadline",
             "label": "發布臨近",
-            "value": 0,
+            "value": 5,
             "weight": 20,
-            "detail": "離截止約 172 小時",
+            "detail": "離截止約 160 小時",
             "source_url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236918/news11511.pdf",
-            "observed_at": "2027-01-01T03:58:03+00:00"
+            "observed_at": "2027-01-01T15:44:47+00:00"
           }
         ],
-        "measured_at": "2027-01-01T03:58:03+00:00"
+        "measured_at": "2027-01-01T15:44:47+00:00"
       }
     }
   ],
@@ -1648,80 +1648,80 @@
       "name": "主計總處 CPI",
       "url": "https://data.gov.tw/dataset/9158",
       "license": "https://data.gov.tw/license",
-      "last_success": "2027-01-01T03:58:03+00:00",
+      "last_success": "2027-01-01T15:44:47+00:00",
       "state": "ok",
       "rows": 668,
-      "checked_at": "2027-01-01T03:58:03+00:00"
+      "checked_at": "2027-01-01T15:44:47+00:00"
     },
     {
       "id": "dgbas_news",
       "name": "主計總處新聞稿",
       "url": "https://www.dgbas.gov.tw/cp.aspx?n=3744&s=1196",
       "license": "https://www.dgbas.gov.tw/cp.aspx?n=3605&s=553",
-      "last_success": "2027-01-01T03:57:46+00:00",
+      "last_success": "2027-01-01T15:44:41+00:00",
       "state": "ok",
       "rows": 35,
-      "checked_at": "2027-01-01T03:57:46+00:00"
+      "checked_at": "2027-01-01T15:44:41+00:00"
     },
     {
       "id": "dgbas_calendar",
       "name": "主計總處 CPI 發布日曆",
       "url": "https://www.stat.gov.tw/News_NoticeCalendar.aspx?n=3717",
       "license": "https://www.dgbas.gov.tw/cp.aspx?n=3605&s=553",
-      "last_success": "2027-01-01T03:57:48+00:00",
+      "last_success": "2027-01-01T15:44:44+00:00",
       "state": "ok",
       "rows": 1,
-      "checked_at": "2027-01-01T03:57:48+00:00"
+      "checked_at": "2027-01-01T15:44:44+00:00"
     },
     {
       "id": "cbc_rates",
       "name": "臺灣央行利率",
       "url": "https://data.gov.tw/dataset/10783",
       "license": "https://data.gov.tw/license",
-      "last_success": "2027-01-01T03:57:44+00:00",
+      "last_success": "2027-01-01T15:44:38+00:00",
       "state": "ok",
       "rows": 77,
-      "checked_at": "2027-01-01T03:57:44+00:00"
+      "checked_at": "2027-01-01T15:44:38+00:00"
     },
     {
       "id": "cbc_news",
       "name": "臺灣央行決議",
       "url": "https://www.cbc.gov.tw/tw/np-357-1.html",
       "license": "https://www.cbc.gov.tw/en/cp-958-40419-F8209-2.html",
-      "last_success": "2027-01-01T03:57:52+00:00",
+      "last_success": "2027-01-01T15:44:46+00:00",
       "state": "ok",
       "rows": 12,
-      "checked_at": "2027-01-01T03:57:52+00:00"
+      "checked_at": "2027-01-01T15:44:46+00:00"
     },
     {
       "id": "cbc_calendar",
       "name": "臺灣央行會議日曆",
       "url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
       "license": "https://www.cbc.gov.tw/en/cp-958-40419-F8209-2.html",
-      "last_success": "2027-01-01T03:57:45+00:00",
+      "last_success": "2027-01-01T15:44:39+00:00",
       "state": "ok",
       "rows": 4,
-      "checked_at": "2027-01-01T03:57:45+00:00"
+      "checked_at": "2027-01-01T15:44:39+00:00"
     },
     {
       "id": "tw_trade",
       "name": "財政部進出口貿易值",
       "url": "https://data.gov.tw/dataset/8378",
       "license": "https://data.gov.tw/license",
-      "last_success": "2027-01-01T03:57:47+00:00",
+      "last_success": "2027-01-01T15:44:41+00:00",
       "state": "ok",
       "rows": 25,
-      "checked_at": "2027-01-01T03:57:47+00:00"
+      "checked_at": "2027-01-01T15:44:41+00:00"
     },
     {
       "id": "bls_series",
       "name": "美國勞工統計局 CPI、失業率、非農",
       "url": "https://www.bls.gov/developers/",
       "license": "https://www.bls.gov/opub/copyright-information.htm",
-      "last_success": "2027-01-01T03:57:46+00:00",
+      "last_success": "2027-01-01T15:44:41+00:00",
       "state": "ok",
       "rows": 531,
-      "checked_at": "2027-01-01T03:57:46+00:00"
+      "checked_at": "2027-01-01T15:44:41+00:00"
     },
     {
       "id": "bls_calendar",
@@ -1731,67 +1731,67 @@
       "last_success": null,
       "state": "failed",
       "error": "HTTP 403",
-      "checked_at": "2027-01-01T03:57:47+00:00"
+      "checked_at": "2027-01-01T15:44:41+00:00"
     },
     {
       "id": "fed_news",
       "name": "聯準會貨幣政策公告",
       "url": "https://www.federalreserve.gov/feeds/feeds.htm",
       "license": "https://www.federalreserve.gov/disclaimer.htm",
-      "last_success": "2027-01-01T03:57:47+00:00",
+      "last_success": "2027-01-01T15:44:41+00:00",
       "state": "ok",
       "rows": 15,
-      "checked_at": "2027-01-01T03:57:47+00:00"
+      "checked_at": "2027-01-01T15:44:41+00:00"
     },
     {
       "id": "fed_calendar",
       "name": "聯準會 2027 FOMC 日曆",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "license": "https://www.federalreserve.gov/disclaimer.htm",
-      "last_success": "2027-01-01T03:57:47+00:00",
+      "last_success": "2027-01-01T15:44:41+00:00",
       "state": "ok",
       "rows": 8,
-      "checked_at": "2027-01-01T03:57:47+00:00"
+      "checked_at": "2027-01-01T15:44:41+00:00"
     },
     {
       "id": "bea_news",
       "name": "美國經濟分析局公告",
       "url": "https://www.bea.gov/resources/for-developers",
       "license": "https://www.bea.gov/help/faq/145",
-      "last_success": "2027-01-01T03:57:47+00:00",
+      "last_success": "2027-01-01T15:44:41+00:00",
       "state": "ok",
       "rows": 35,
-      "checked_at": "2027-01-01T03:57:47+00:00"
+      "checked_at": "2027-01-01T15:44:41+00:00"
     },
     {
       "id": "gdelt",
       "name": "GDELT 臺灣新聞線索",
       "url": "https://www.gdeltproject.org/",
       "license": "https://www.gdeltproject.org/about.html#termsofuse",
-      "last_success": "2027-01-01T03:57:47+00:00",
+      "last_success": "2027-01-01T15:44:42+00:00",
       "state": "ok",
-      "rows": 3,
-      "checked_at": "2027-01-01T03:57:47+00:00"
+      "rows": 2,
+      "checked_at": "2027-01-01T15:44:42+00:00"
     },
     {
       "id": "google_trends",
       "name": "Google 臺灣熱搜 RSS",
       "url": "https://trends.google.com/trending?geo=TW",
       "license": "https://support.google.com/trends/answer/4365538",
-      "last_success": "2027-01-01T03:57:47+00:00",
+      "last_success": "2027-01-01T15:44:42+00:00",
       "state": "ok",
       "rows": 10,
-      "checked_at": "2027-01-01T03:57:47+00:00"
+      "checked_at": "2027-01-01T15:44:42+00:00"
     },
     {
       "id": "wiki_attention",
       "name": "Wikimedia 中文主題閱讀量",
       "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
       "license": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
-      "last_success": "2027-01-01T03:57:48+00:00",
+      "last_success": "2027-01-01T15:44:42+00:00",
       "state": "ok",
       "rows": 36,
-      "checked_at": "2027-01-01T03:57:48+00:00"
+      "checked_at": "2027-01-01T15:44:42+00:00"
     }
   ],
   "updates": [
@@ -1895,6 +1895,16 @@
     }
   ],
   "news_leads": [
+    {
+      "url": "https://www.wwaytv3.com/new-years-eve-celebrations-ring-in-2027-around-the-world-see-the-photos/",
+      "domain": "wwaytv3.com",
+      "gdelt_observed_at": "2027-01-01T15:45:00+00:00"
+    },
+    {
+      "url": "https://www.aol.com/articles/cathie-wood-ark-kept-adding-150525000.html",
+      "domain": "aol.com",
+      "gdelt_observed_at": "2027-01-01T15:45:00+00:00"
+    },
     {
       "url": "http://www.rockymounttelegram.com/news/world/from-australia-to-kenya-to-south-korea-crowds-ring-in-2027-with-fireworks-and-hopes/article_de134998-bfae-5157-9a90-16834b9928eb.html",
       "domain": "rockymounttelegram.com",
