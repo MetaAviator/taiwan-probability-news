@@ -1,0 +1,1581 @@
+{
+  "generated_at": "2027-01-01T03:50:59+00:00",
+  "events": [
+    {
+      "id": "tw-rates-2027-03-18",
+      "kind": "tw-rates",
+      "region": "臺灣",
+      "title": "臺灣央行下一次會議會調整重貼現率嗎？",
+      "date": "2027-03-18",
+      "calendar_url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
+      "period": "2027-03-18",
+      "reference": "2.125％",
+      "reference_period": "2026-12-17",
+      "reference_value": 2.125,
+      "resolution": "以央行本次理監事會後公布的重貼現率與會前有效利率比較，判定升息、維持或降息。",
+      "outcomes": {
+        "up": "升息",
+        "flat": "維持",
+        "down": "降息"
+      },
+      "prior": null,
+      "history": [
+        {
+          "date": "2016-03-25",
+          "value": 1.5
+        },
+        {
+          "date": "2016-07-01",
+          "value": 1.375
+        },
+        {
+          "date": "2020-03-20",
+          "value": 1.125
+        },
+        {
+          "date": "2022-03-18",
+          "value": 1.375
+        },
+        {
+          "date": "2022-06-17",
+          "value": 1.5
+        },
+        {
+          "date": "2022-09-23",
+          "value": 1.625
+        },
+        {
+          "date": "2022-12-16",
+          "value": 1.75
+        },
+        {
+          "date": "2023-03-24",
+          "value": 1.875
+        },
+        {
+          "date": "2024-03-22",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-17",
+          "value": 2.125
+        }
+      ],
+      "evidence": [
+        {
+          "id": "latest",
+          "title": "最近央行公告或歷史表中的重貼現率",
+          "value": "2.125％ · 來源日期 2026-12-17",
+          "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
+        },
+        {
+          "id": "decision",
+          "title": "央行決議索引",
+          "value": "中央銀行理監事聯席會議決議新聞稿",
+          "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
+        },
+        {
+          "id": "inflation",
+          "title": "最新臺灣 CPI 年增率",
+          "value": "2026-11 · 2.53％",
+          "url": "https://data.gov.tw/dataset/9158"
+        }
+      ],
+      "unit": "%",
+      "state": "upcoming",
+      "stale": false,
+      "market": null,
+      "lock_at": "2027-03-18T00:00:00+08:00",
+      "result": null,
+      "forecast": {
+        "probabilities": {
+          "up": 15,
+          "flat": 65,
+          "down": 20
+        },
+        "factors": [
+          {
+            "evidence_id": "inflation",
+            "outcome": "flat",
+            "impact": "支持",
+            "observation": "2026-11 · 2.53％"
+          },
+          {
+            "evidence_id": "latest",
+            "outcome": "flat",
+            "impact": "不確定",
+            "observation": "2.125％ · 來源日期 2026-12-17"
+          },
+          {
+            "evidence_id": "decision",
+            "outcome": "flat",
+            "impact": "不確定",
+            "observation": "中央銀行理監事聯席會議決議新聞稿"
+          }
+        ],
+        "model": "qwen3.5:9b-vibe-64k",
+        "issued_at": "2027-01-01T03:50:43+00:00",
+        "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+        "version": 4,
+        "provider": "ollama",
+        "issue_deadline": "2027-03-18T00:00:00+08:00",
+        "evidence": [
+          {
+            "id": "latest",
+            "title": "最近央行公告或歷史表中的重貼現率",
+            "value": "2.125％ · 來源日期 2026-12-17",
+            "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
+          },
+          {
+            "id": "decision",
+            "title": "央行決議索引",
+            "value": "中央銀行理監事聯席會議決議新聞稿",
+            "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
+          },
+          {
+            "id": "inflation",
+            "title": "最新臺灣 CPI 年增率",
+            "value": "2026-11 · 2.53％",
+            "url": "https://data.gov.tw/dataset/9158"
+          }
+        ],
+        "reference": "2.125％",
+        "source_fetched_at": {
+          "dgbas_cpi": "2027-01-01T03:50:30+00:00",
+          "dgbas_news": "2027-01-01T03:50:22+00:00",
+          "cbc_rates": "2027-01-01T03:50:20+00:00",
+          "cbc_news": "2027-01-01T03:50:29+00:00",
+          "cbc_calendar": "2027-01-01T03:50:21+00:00",
+          "tw_trade": "2027-01-01T03:50:22+00:00",
+          "bls_series": "2027-01-01T03:50:22+00:00",
+          "fed_news": "2027-01-01T03:50:22+00:00",
+          "fed_calendar": "2027-01-01T03:50:22+00:00",
+          "bea_news": "2027-01-01T03:50:23+00:00",
+          "gdelt": "2027-01-01T03:50:23+00:00",
+          "google_trends": "2027-01-01T03:50:23+00:00",
+          "wiki_attention": "2027-01-01T03:50:24+00:00"
+        },
+        "evidence_fingerprint": "95716d547bc37de3c23ac951b136a2cec71f47c898859dabd23e1bacadc4db76"
+      },
+      "forecast_status": "experimental",
+      "forecast_history": [
+        {
+          "probabilities": {
+            "up": 15,
+            "flat": 65,
+            "down": 20
+          },
+          "factors": [
+            {
+              "evidence_id": "inflation",
+              "outcome": "flat",
+              "impact": "支持",
+              "observation": "2026-11 · 2.53％"
+            },
+            {
+              "evidence_id": "latest",
+              "outcome": "flat",
+              "impact": "不確定",
+              "observation": "2.125％ · 來源日期 2026-12-17"
+            },
+            {
+              "evidence_id": "decision",
+              "outcome": "flat",
+              "impact": "不確定",
+              "observation": "中央銀行理監事聯席會議決議新聞稿"
+            }
+          ],
+          "model": "qwen3.5:9b-vibe-64k",
+          "issued_at": "2027-01-01T03:50:43+00:00",
+          "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+          "version": 4,
+          "provider": "ollama",
+          "issue_deadline": "2027-03-18T00:00:00+08:00",
+          "evidence": [
+            {
+              "id": "latest",
+              "title": "最近央行公告或歷史表中的重貼現率",
+              "value": "2.125％ · 來源日期 2026-12-17",
+              "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
+            },
+            {
+              "id": "decision",
+              "title": "央行決議索引",
+              "value": "中央銀行理監事聯席會議決議新聞稿",
+              "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html"
+            },
+            {
+              "id": "inflation",
+              "title": "最新臺灣 CPI 年增率",
+              "value": "2026-11 · 2.53％",
+              "url": "https://data.gov.tw/dataset/9158"
+            }
+          ],
+          "reference": "2.125％",
+          "source_fetched_at": {
+            "dgbas_cpi": "2027-01-01T03:50:30+00:00",
+            "dgbas_news": "2027-01-01T03:50:22+00:00",
+            "cbc_rates": "2027-01-01T03:50:20+00:00",
+            "cbc_news": "2027-01-01T03:50:29+00:00",
+            "cbc_calendar": "2027-01-01T03:50:21+00:00",
+            "tw_trade": "2027-01-01T03:50:22+00:00",
+            "bls_series": "2027-01-01T03:50:22+00:00",
+            "fed_news": "2027-01-01T03:50:22+00:00",
+            "fed_calendar": "2027-01-01T03:50:22+00:00",
+            "bea_news": "2027-01-01T03:50:23+00:00",
+            "gdelt": "2027-01-01T03:50:23+00:00",
+            "google_trends": "2027-01-01T03:50:23+00:00",
+            "wiki_attention": "2027-01-01T03:50:24+00:00"
+          },
+          "evidence_fingerprint": "95716d547bc37de3c23ac951b136a2cec71f47c898859dabd23e1bacadc4db76"
+        }
+      ],
+      "heat": {
+        "score": 31,
+        "coverage": 20,
+        "factors": [
+          {
+            "id": "google",
+            "label": "Google 臺灣熱搜",
+            "value": null,
+            "weight": 35,
+            "detail": "未取得相符的熱門榜數字",
+            "source_url": "https://trends.google.com/trending?geo=TW",
+            "observed_at": "2027-01-01T03:50:23+00:00"
+          },
+          {
+            "id": "media",
+            "label": "近 24 小時媒體線索",
+            "value": null,
+            "weight": 25,
+            "detail": "取樣中未找到可可靠比對的網域",
+            "source_url": "https://www.gdeltproject.org/",
+            "observed_at": "2027-01-01T03:50:23+00:00"
+          },
+          {
+            "id": "wiki",
+            "label": "中文維基主題關注",
+            "value": 51,
+            "weight": 20,
+            "detail": "「中華民國中央銀行」2026-12-30 約 1.07 倍於前七日均值",
+            "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
+            "observed_at": "2027-01-01T03:50:24+00:00"
+          },
+          {
+            "id": "deadline",
+            "label": "發布臨近",
+            "value": null,
+            "weight": 20,
+            "detail": "未有可確認的發布時刻",
+            "source_url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
+            "observed_at": "2027-01-01T03:50:30+00:00"
+          }
+        ],
+        "measured_at": "2027-01-01T03:50:30+00:00"
+      }
+    },
+    {
+      "id": "us-cpi-2026-12",
+      "kind": "us-cpi",
+      "region": "美國",
+      "title": "2026-12 美國 CPI 年增率會上升嗎？",
+      "period": "2026-12",
+      "date": "2027-01-13T21:30:00+08:00",
+      "date_basis": "官方日程核對",
+      "calendar_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "resolution": "比較 2026-12 與 2026-11 的指標。變動達正負 0.10 個百分點分別視為上升或下降，中間區間為大致持平。以指定資料源的首次公布值判定。",
+      "reference": "3.68％",
+      "reference_period": "2026-11",
+      "reference_value": 3.68,
+      "unit": "%",
+      "outcomes": {
+        "up": "上升",
+        "flat": "大致持平",
+        "down": "下降"
+      },
+      "prior": {
+        "probabilities": {
+          "up": 35.9,
+          "flat": 33.3,
+          "down": 30.8
+        },
+        "samples": 36,
+        "method": "最近 36 組相鄰月變動頻率，含平滑處理。"
+      },
+      "history": [
+        {
+          "period": "2025-08",
+          "value": 2.92
+        },
+        {
+          "period": "2025-09",
+          "value": 3.01
+        },
+        {
+          "period": "2025-11",
+          "value": 2.74
+        },
+        {
+          "period": "2025-12",
+          "value": 2.68
+        },
+        {
+          "period": "2026-01",
+          "value": 2.39
+        },
+        {
+          "period": "2026-02",
+          "value": 2.41
+        },
+        {
+          "period": "2026-03",
+          "value": 3.26
+        },
+        {
+          "period": "2026-04",
+          "value": 3.81
+        },
+        {
+          "period": "2026-05",
+          "value": 4.25
+        },
+        {
+          "period": "2026-06",
+          "value": 3.53
+        },
+        {
+          "period": "2026-07",
+          "value": 3.36
+        },
+        {
+          "period": "2026-08",
+          "value": 3.4
+        },
+        {
+          "period": "2026-09",
+          "value": 3.74
+        },
+        {
+          "period": "2026-11",
+          "value": 3.68
+        }
+      ],
+      "evidence": [
+        {
+          "id": "latest",
+          "title": "最新 美國 CPI 年增率",
+          "value": "2026-11 · 3.68％",
+          "url": "https://www.bls.gov/cpi/"
+        },
+        {
+          "id": "trend",
+          "title": "近六期變化",
+          "value": "4.25％ → 3.53％ → 3.36％ → 3.40％ → 3.74％ → 3.68％",
+          "url": "https://www.bls.gov/cpi/"
+        },
+        {
+          "id": "frequency",
+          "title": "近三年方向分布",
+          "value": "上升 35.9％ · 持平 33.3％ · 下降 30.8％",
+          "url": "https://www.bls.gov/cpi/"
+        },
+        {
+          "id": "component_0",
+          "title": "核心 CPI年增率",
+          "value": "2026-11 · 2.89％，前期 2.56％",
+          "url": "https://www.bls.gov/cpi/"
+        },
+        {
+          "id": "component_1",
+          "title": "能源 CPI年增率",
+          "value": "2026-11 · 13.92％，前期 20.45％",
+          "url": "https://www.bls.gov/cpi/"
+        }
+      ],
+      "state": "upcoming",
+      "stale": false,
+      "market": null,
+      "lock_at": "2027-01-13T21:30:00+08:00",
+      "result": null,
+      "forecast": {
+        "probabilities": {
+          "up": 42,
+          "flat": 35,
+          "down": 23
+        },
+        "factors": [
+          {
+            "evidence_id": "component_0",
+            "outcome": "up",
+            "impact": "支持",
+            "observation": "2026-11 · 2.89％，前期 2.56％"
+          },
+          {
+            "evidence_id": "component_1",
+            "outcome": "down",
+            "impact": "反對",
+            "observation": "2026-11 · 13.92％，前期 20.45％"
+          },
+          {
+            "evidence_id": "trend",
+            "outcome": "flat",
+            "impact": "不確定",
+            "observation": "4.25％ → 3.53％ → 3.36％ → 3.40％ → 3.74％ → 3.68％"
+          }
+        ],
+        "model": "qwen3.5:9b-vibe-64k",
+        "issued_at": "2027-01-01T03:50:49+00:00",
+        "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+        "version": 4,
+        "provider": "ollama",
+        "issue_deadline": "2027-01-13T21:30:00+08:00",
+        "evidence": [
+          {
+            "id": "latest",
+            "title": "最新 美國 CPI 年增率",
+            "value": "2026-11 · 3.68％",
+            "url": "https://www.bls.gov/cpi/"
+          },
+          {
+            "id": "trend",
+            "title": "近六期變化",
+            "value": "4.25％ → 3.53％ → 3.36％ → 3.40％ → 3.74％ → 3.68％",
+            "url": "https://www.bls.gov/cpi/"
+          },
+          {
+            "id": "frequency",
+            "title": "近三年方向分布",
+            "value": "上升 35.9％ · 持平 33.3％ · 下降 30.8％",
+            "url": "https://www.bls.gov/cpi/"
+          },
+          {
+            "id": "component_0",
+            "title": "核心 CPI年增率",
+            "value": "2026-11 · 2.89％，前期 2.56％",
+            "url": "https://www.bls.gov/cpi/"
+          },
+          {
+            "id": "component_1",
+            "title": "能源 CPI年增率",
+            "value": "2026-11 · 13.92％，前期 20.45％",
+            "url": "https://www.bls.gov/cpi/"
+          }
+        ],
+        "reference": "3.68％",
+        "source_fetched_at": {
+          "dgbas_cpi": "2027-01-01T03:50:30+00:00",
+          "dgbas_news": "2027-01-01T03:50:22+00:00",
+          "cbc_rates": "2027-01-01T03:50:20+00:00",
+          "cbc_news": "2027-01-01T03:50:29+00:00",
+          "cbc_calendar": "2027-01-01T03:50:21+00:00",
+          "tw_trade": "2027-01-01T03:50:22+00:00",
+          "bls_series": "2027-01-01T03:50:22+00:00",
+          "fed_news": "2027-01-01T03:50:22+00:00",
+          "fed_calendar": "2027-01-01T03:50:22+00:00",
+          "bea_news": "2027-01-01T03:50:23+00:00",
+          "gdelt": "2027-01-01T03:50:23+00:00",
+          "google_trends": "2027-01-01T03:50:23+00:00",
+          "wiki_attention": "2027-01-01T03:50:24+00:00"
+        },
+        "evidence_fingerprint": "5cc52ce47e310ce0552ff03635247171d64d545488569d394d3084f43ae6578d"
+      },
+      "forecast_status": "experimental",
+      "forecast_history": [
+        {
+          "probabilities": {
+            "up": 42,
+            "flat": 35,
+            "down": 23
+          },
+          "factors": [
+            {
+              "evidence_id": "component_0",
+              "outcome": "up",
+              "impact": "支持",
+              "observation": "2026-11 · 2.89％，前期 2.56％"
+            },
+            {
+              "evidence_id": "component_1",
+              "outcome": "down",
+              "impact": "反對",
+              "observation": "2026-11 · 13.92％，前期 20.45％"
+            },
+            {
+              "evidence_id": "trend",
+              "outcome": "flat",
+              "impact": "不確定",
+              "observation": "4.25％ → 3.53％ → 3.36％ → 3.40％ → 3.74％ → 3.68％"
+            }
+          ],
+          "model": "qwen3.5:9b-vibe-64k",
+          "issued_at": "2027-01-01T03:50:49+00:00",
+          "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+          "version": 4,
+          "provider": "ollama",
+          "issue_deadline": "2027-01-13T21:30:00+08:00",
+          "evidence": [
+            {
+              "id": "latest",
+              "title": "最新 美國 CPI 年增率",
+              "value": "2026-11 · 3.68％",
+              "url": "https://www.bls.gov/cpi/"
+            },
+            {
+              "id": "trend",
+              "title": "近六期變化",
+              "value": "4.25％ → 3.53％ → 3.36％ → 3.40％ → 3.74％ → 3.68％",
+              "url": "https://www.bls.gov/cpi/"
+            },
+            {
+              "id": "frequency",
+              "title": "近三年方向分布",
+              "value": "上升 35.9％ · 持平 33.3％ · 下降 30.8％",
+              "url": "https://www.bls.gov/cpi/"
+            },
+            {
+              "id": "component_0",
+              "title": "核心 CPI年增率",
+              "value": "2026-11 · 2.89％，前期 2.56％",
+              "url": "https://www.bls.gov/cpi/"
+            },
+            {
+              "id": "component_1",
+              "title": "能源 CPI年增率",
+              "value": "2026-11 · 13.92％，前期 20.45％",
+              "url": "https://www.bls.gov/cpi/"
+            }
+          ],
+          "reference": "3.68％",
+          "source_fetched_at": {
+            "dgbas_cpi": "2027-01-01T03:50:30+00:00",
+            "dgbas_news": "2027-01-01T03:50:22+00:00",
+            "cbc_rates": "2027-01-01T03:50:20+00:00",
+            "cbc_news": "2027-01-01T03:50:29+00:00",
+            "cbc_calendar": "2027-01-01T03:50:21+00:00",
+            "tw_trade": "2027-01-01T03:50:22+00:00",
+            "bls_series": "2027-01-01T03:50:22+00:00",
+            "fed_news": "2027-01-01T03:50:22+00:00",
+            "fed_calendar": "2027-01-01T03:50:22+00:00",
+            "bea_news": "2027-01-01T03:50:23+00:00",
+            "gdelt": "2027-01-01T03:50:23+00:00",
+            "google_trends": "2027-01-01T03:50:23+00:00",
+            "wiki_attention": "2027-01-01T03:50:24+00:00"
+          },
+          "evidence_fingerprint": "5cc52ce47e310ce0552ff03635247171d64d545488569d394d3084f43ae6578d"
+        }
+      ],
+      "heat": {
+        "score": 19,
+        "coverage": 40,
+        "factors": [
+          {
+            "id": "google",
+            "label": "Google 臺灣熱搜",
+            "value": null,
+            "weight": 35,
+            "detail": "未取得相符的熱門榜數字",
+            "source_url": "https://trends.google.com/trending?geo=TW",
+            "observed_at": "2027-01-01T03:50:23+00:00"
+          },
+          {
+            "id": "media",
+            "label": "近 24 小時媒體線索",
+            "value": null,
+            "weight": 25,
+            "detail": "取樣中未找到可可靠比對的網域",
+            "source_url": "https://www.gdeltproject.org/",
+            "observed_at": "2027-01-01T03:50:23+00:00"
+          },
+          {
+            "id": "wiki",
+            "label": "中文維基主題關注",
+            "value": 55,
+            "weight": 20,
+            "detail": "「消費者物價指數」2026-12-30 約 1.25 倍於前七日均值",
+            "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
+            "observed_at": "2027-01-01T03:50:24+00:00"
+          },
+          {
+            "id": "deadline",
+            "label": "發布臨近",
+            "value": 0,
+            "weight": 20,
+            "detail": "離截止約 298 小時",
+            "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+            "observed_at": "2027-01-01T03:50:30+00:00"
+          }
+        ],
+        "measured_at": "2027-01-01T03:50:30+00:00"
+      }
+    },
+    {
+      "id": "us-jobs-2026-12",
+      "kind": "us-jobs",
+      "region": "美國",
+      "title": "2026-12 美國失業率會上升嗎？",
+      "period": "2026-12",
+      "date": "2027-01-08T21:30:00+08:00",
+      "date_basis": "官方日程核對",
+      "calendar_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "resolution": "比較 2026-12 與 2026-11 的指標。變動達正負 0.10 個百分點分別視為上升或下降，中間區間為大致持平。以指定資料源的首次公布值判定。",
+      "reference": "4.00％",
+      "reference_period": "2026-11",
+      "reference_value": 4.0,
+      "unit": "%",
+      "outcomes": {
+        "up": "上升",
+        "flat": "大致持平",
+        "down": "下降"
+      },
+      "prior": {
+        "probabilities": {
+          "up": 33.3,
+          "flat": 30.8,
+          "down": 35.9
+        },
+        "samples": 36,
+        "method": "最近 36 組相鄰月變動頻率，含平滑處理。"
+      },
+      "history": [
+        {
+          "period": "2025-09",
+          "value": 4.4
+        },
+        {
+          "period": "2025-11",
+          "value": 4.5
+        },
+        {
+          "period": "2025-12",
+          "value": 4.4
+        },
+        {
+          "period": "2026-01",
+          "value": 4.3
+        },
+        {
+          "period": "2026-02",
+          "value": 4.4
+        },
+        {
+          "period": "2026-03",
+          "value": 4.3
+        },
+        {
+          "period": "2026-04",
+          "value": 4.3
+        },
+        {
+          "period": "2026-05",
+          "value": 4.3
+        },
+        {
+          "period": "2026-06",
+          "value": 4.2
+        },
+        {
+          "period": "2026-07",
+          "value": 4.1
+        },
+        {
+          "period": "2026-08",
+          "value": 4.1
+        },
+        {
+          "period": "2026-09",
+          "value": 4.2
+        },
+        {
+          "period": "2026-10",
+          "value": 4.1
+        },
+        {
+          "period": "2026-11",
+          "value": 4.0
+        }
+      ],
+      "evidence": [
+        {
+          "id": "latest",
+          "title": "最新 美國失業率",
+          "value": "2026-11 · 4.00％",
+          "url": "https://www.bls.gov/cps/"
+        },
+        {
+          "id": "trend",
+          "title": "近六期變化",
+          "value": "4.20％ → 4.10％ → 4.10％ → 4.20％ → 4.10％ → 4.00％",
+          "url": "https://www.bls.gov/cps/"
+        },
+        {
+          "id": "frequency",
+          "title": "近三年方向分布",
+          "value": "上升 33.3％ · 持平 30.8％ · 下降 35.9％",
+          "url": "https://www.bls.gov/cps/"
+        },
+        {
+          "id": "payroll",
+          "title": "非農就業月變動",
+          "value": "2026-11 · -6 千人",
+          "url": "https://www.bls.gov/ces/"
+        }
+      ],
+      "state": "upcoming",
+      "stale": false,
+      "market": null,
+      "lock_at": "2027-01-08T21:30:00+08:00",
+      "result": null,
+      "forecast": {
+        "probabilities": {
+          "up": 35,
+          "flat": 30,
+          "down": 35
+        },
+        "factors": [
+          {
+            "evidence_id": "payroll",
+            "outcome": "up",
+            "impact": "支持",
+            "observation": "2026-11 · -6 千人"
+          },
+          {
+            "evidence_id": "trend",
+            "outcome": "flat",
+            "impact": "不確定",
+            "observation": "4.20％ → 4.10％ → 4.10％ → 4.20％ → 4.10％ → 4.00％"
+          },
+          {
+            "evidence_id": "frequency",
+            "outcome": "up",
+            "impact": "支持",
+            "observation": "上升 33.3％ · 持平 30.8％ · 下降 35.9％"
+          }
+        ],
+        "model": "qwen3.5:9b-vibe-64k",
+        "issued_at": "2027-01-01T03:50:54+00:00",
+        "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+        "version": 4,
+        "provider": "ollama",
+        "issue_deadline": "2027-01-08T21:30:00+08:00",
+        "evidence": [
+          {
+            "id": "latest",
+            "title": "最新 美國失業率",
+            "value": "2026-11 · 4.00％",
+            "url": "https://www.bls.gov/cps/"
+          },
+          {
+            "id": "trend",
+            "title": "近六期變化",
+            "value": "4.20％ → 4.10％ → 4.10％ → 4.20％ → 4.10％ → 4.00％",
+            "url": "https://www.bls.gov/cps/"
+          },
+          {
+            "id": "frequency",
+            "title": "近三年方向分布",
+            "value": "上升 33.3％ · 持平 30.8％ · 下降 35.9％",
+            "url": "https://www.bls.gov/cps/"
+          },
+          {
+            "id": "payroll",
+            "title": "非農就業月變動",
+            "value": "2026-11 · -6 千人",
+            "url": "https://www.bls.gov/ces/"
+          }
+        ],
+        "reference": "4.00％",
+        "source_fetched_at": {
+          "dgbas_cpi": "2027-01-01T03:50:30+00:00",
+          "dgbas_news": "2027-01-01T03:50:22+00:00",
+          "cbc_rates": "2027-01-01T03:50:20+00:00",
+          "cbc_news": "2027-01-01T03:50:29+00:00",
+          "cbc_calendar": "2027-01-01T03:50:21+00:00",
+          "tw_trade": "2027-01-01T03:50:22+00:00",
+          "bls_series": "2027-01-01T03:50:22+00:00",
+          "fed_news": "2027-01-01T03:50:22+00:00",
+          "fed_calendar": "2027-01-01T03:50:22+00:00",
+          "bea_news": "2027-01-01T03:50:23+00:00",
+          "gdelt": "2027-01-01T03:50:23+00:00",
+          "google_trends": "2027-01-01T03:50:23+00:00",
+          "wiki_attention": "2027-01-01T03:50:24+00:00"
+        },
+        "evidence_fingerprint": "8c3683ed97a85ef8562c43c7a31bfa3f7978a6c5dd45d0b260532ee851378e1b"
+      },
+      "forecast_status": "experimental",
+      "forecast_history": [
+        {
+          "probabilities": {
+            "up": 35,
+            "flat": 30,
+            "down": 35
+          },
+          "factors": [
+            {
+              "evidence_id": "payroll",
+              "outcome": "up",
+              "impact": "支持",
+              "observation": "2026-11 · -6 千人"
+            },
+            {
+              "evidence_id": "trend",
+              "outcome": "flat",
+              "impact": "不確定",
+              "observation": "4.20％ → 4.10％ → 4.10％ → 4.20％ → 4.10％ → 4.00％"
+            },
+            {
+              "evidence_id": "frequency",
+              "outcome": "up",
+              "impact": "支持",
+              "observation": "上升 33.3％ · 持平 30.8％ · 下降 35.9％"
+            }
+          ],
+          "model": "qwen3.5:9b-vibe-64k",
+          "issued_at": "2027-01-01T03:50:54+00:00",
+          "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+          "version": 4,
+          "provider": "ollama",
+          "issue_deadline": "2027-01-08T21:30:00+08:00",
+          "evidence": [
+            {
+              "id": "latest",
+              "title": "最新 美國失業率",
+              "value": "2026-11 · 4.00％",
+              "url": "https://www.bls.gov/cps/"
+            },
+            {
+              "id": "trend",
+              "title": "近六期變化",
+              "value": "4.20％ → 4.10％ → 4.10％ → 4.20％ → 4.10％ → 4.00％",
+              "url": "https://www.bls.gov/cps/"
+            },
+            {
+              "id": "frequency",
+              "title": "近三年方向分布",
+              "value": "上升 33.3％ · 持平 30.8％ · 下降 35.9％",
+              "url": "https://www.bls.gov/cps/"
+            },
+            {
+              "id": "payroll",
+              "title": "非農就業月變動",
+              "value": "2026-11 · -6 千人",
+              "url": "https://www.bls.gov/ces/"
+            }
+          ],
+          "reference": "4.00％",
+          "source_fetched_at": {
+            "dgbas_cpi": "2027-01-01T03:50:30+00:00",
+            "dgbas_news": "2027-01-01T03:50:22+00:00",
+            "cbc_rates": "2027-01-01T03:50:20+00:00",
+            "cbc_news": "2027-01-01T03:50:29+00:00",
+            "cbc_calendar": "2027-01-01T03:50:21+00:00",
+            "tw_trade": "2027-01-01T03:50:22+00:00",
+            "bls_series": "2027-01-01T03:50:22+00:00",
+            "fed_news": "2027-01-01T03:50:22+00:00",
+            "fed_calendar": "2027-01-01T03:50:22+00:00",
+            "bea_news": "2027-01-01T03:50:23+00:00",
+            "gdelt": "2027-01-01T03:50:23+00:00",
+            "google_trends": "2027-01-01T03:50:23+00:00",
+            "wiki_attention": "2027-01-01T03:50:24+00:00"
+          },
+          "evidence_fingerprint": "8c3683ed97a85ef8562c43c7a31bfa3f7978a6c5dd45d0b260532ee851378e1b"
+        }
+      ],
+      "heat": {
+        "score": 17,
+        "coverage": 40,
+        "factors": [
+          {
+            "id": "google",
+            "label": "Google 臺灣熱搜",
+            "value": null,
+            "weight": 35,
+            "detail": "未取得相符的熱門榜數字",
+            "source_url": "https://trends.google.com/trending?geo=TW",
+            "observed_at": "2027-01-01T03:50:23+00:00"
+          },
+          {
+            "id": "media",
+            "label": "近 24 小時媒體線索",
+            "value": null,
+            "weight": 25,
+            "detail": "取樣中未找到可可靠比對的網域",
+            "source_url": "https://www.gdeltproject.org/",
+            "observed_at": "2027-01-01T03:50:23+00:00"
+          },
+          {
+            "id": "wiki",
+            "label": "中文維基主題關注",
+            "value": 49,
+            "weight": 20,
+            "detail": "「失業率」2026-12-30 約 0.93 倍於前七日均值",
+            "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
+            "observed_at": "2027-01-01T03:50:24+00:00"
+          },
+          {
+            "id": "deadline",
+            "label": "發布臨近",
+            "value": 0,
+            "weight": 20,
+            "detail": "離截止約 178 小時",
+            "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+            "observed_at": "2027-01-01T03:50:30+00:00"
+          }
+        ],
+        "measured_at": "2027-01-01T03:50:30+00:00"
+      }
+    },
+    {
+      "id": "tw-cpi-2026-12",
+      "kind": "tw-cpi",
+      "region": "臺灣",
+      "title": "2026-12 臺灣 CPI 年增率會上升嗎？",
+      "period": "2026-12",
+      "date": "2027-01-08T16:00:00+08:00",
+      "date_basis": "官方新聞稿核對",
+      "calendar_url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236918/news11511.pdf#page=6",
+      "resolution": "比較 2026-12 與 2026-11 的指標。變動達正負 0.10 個百分點分別視為上升或下降，中間區間為大致持平。以指定資料源的首次公布值判定。",
+      "reference": "2.53％",
+      "reference_period": "2026-11",
+      "reference_value": 2.53,
+      "unit": "%",
+      "outcomes": {
+        "up": "上升",
+        "flat": "大致持平",
+        "down": "下降"
+      },
+      "prior": {
+        "probabilities": {
+          "up": 41.0,
+          "flat": 12.8,
+          "down": 46.2
+        },
+        "samples": 36,
+        "method": "最近 36 組相鄰月變動頻率，含平滑處理。"
+      },
+      "history": [
+        {
+          "period": "2025-10",
+          "value": 1.47
+        },
+        {
+          "period": "2025-11",
+          "value": 1.21
+        },
+        {
+          "period": "2025-12",
+          "value": 1.3
+        },
+        {
+          "period": "2026-01",
+          "value": 0.71
+        },
+        {
+          "period": "2026-02",
+          "value": 1.75
+        },
+        {
+          "period": "2026-03",
+          "value": 1.2
+        },
+        {
+          "period": "2026-04",
+          "value": 1.72
+        },
+        {
+          "period": "2026-05",
+          "value": 2.19
+        },
+        {
+          "period": "2026-06",
+          "value": 2.56
+        },
+        {
+          "period": "2026-07",
+          "value": 2.52
+        },
+        {
+          "period": "2026-08",
+          "value": 2.05
+        },
+        {
+          "period": "2026-09",
+          "value": 2.76
+        },
+        {
+          "period": "2026-10",
+          "value": 2.35
+        },
+        {
+          "period": "2026-11",
+          "value": 2.53
+        }
+      ],
+      "evidence": [
+        {
+          "id": "latest",
+          "title": "最新 臺灣 CPI 年增率",
+          "value": "2026-11 · 2.53％",
+          "url": "https://data.gov.tw/dataset/9158"
+        },
+        {
+          "id": "trend",
+          "title": "近六期變化",
+          "value": "2.56％ → 2.52％ → 2.05％ → 2.76％ → 2.35％ → 2.53％",
+          "url": "https://data.gov.tw/dataset/9158"
+        },
+        {
+          "id": "frequency",
+          "title": "近三年方向分布",
+          "value": "上升 41.0％ · 持平 12.8％ · 下降 46.2％",
+          "url": "https://data.gov.tw/dataset/9158"
+        },
+        {
+          "id": "component_0",
+          "title": "食物類年增率",
+          "value": "2026-11 · 2.48％，前期 2.06％",
+          "url": "https://data.gov.tw/dataset/9158"
+        },
+        {
+          "id": "component_1",
+          "title": "居住類年增率",
+          "value": "2026-11 · 2.12％，前期 2.10％",
+          "url": "https://data.gov.tw/dataset/9158"
+        },
+        {
+          "id": "component_2",
+          "title": "交通及通訊類年增率",
+          "value": "2026-11 · 4.68％，前期 4.35％",
+          "url": "https://data.gov.tw/dataset/9158"
+        }
+      ],
+      "state": "upcoming",
+      "stale": false,
+      "market": null,
+      "lock_at": "2027-01-08T16:00:00+08:00",
+      "result": null,
+      "forecast": {
+        "probabilities": {
+          "up": 42,
+          "flat": 35,
+          "down": 23
+        },
+        "factors": [
+          {
+            "evidence_id": "component_0",
+            "outcome": "up",
+            "impact": "支持",
+            "observation": "2026-11 · 2.48％，前期 2.06％"
+          },
+          {
+            "evidence_id": "component_2",
+            "outcome": "up",
+            "impact": "支持",
+            "observation": "2026-11 · 4.68％，前期 4.35％"
+          },
+          {
+            "evidence_id": "component_1",
+            "outcome": "flat",
+            "impact": "不確定",
+            "observation": "2026-11 · 2.12％，前期 2.10％"
+          }
+        ],
+        "model": "qwen3.5:9b-vibe-64k",
+        "issued_at": "2027-01-01T03:50:59+00:00",
+        "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+        "version": 4,
+        "provider": "ollama",
+        "issue_deadline": "2027-01-08T16:00:00+08:00",
+        "evidence": [
+          {
+            "id": "latest",
+            "title": "最新 臺灣 CPI 年增率",
+            "value": "2026-11 · 2.53％",
+            "url": "https://data.gov.tw/dataset/9158"
+          },
+          {
+            "id": "trend",
+            "title": "近六期變化",
+            "value": "2.56％ → 2.52％ → 2.05％ → 2.76％ → 2.35％ → 2.53％",
+            "url": "https://data.gov.tw/dataset/9158"
+          },
+          {
+            "id": "frequency",
+            "title": "近三年方向分布",
+            "value": "上升 41.0％ · 持平 12.8％ · 下降 46.2％",
+            "url": "https://data.gov.tw/dataset/9158"
+          },
+          {
+            "id": "component_0",
+            "title": "食物類年增率",
+            "value": "2026-11 · 2.48％，前期 2.06％",
+            "url": "https://data.gov.tw/dataset/9158"
+          },
+          {
+            "id": "component_1",
+            "title": "居住類年增率",
+            "value": "2026-11 · 2.12％，前期 2.10％",
+            "url": "https://data.gov.tw/dataset/9158"
+          },
+          {
+            "id": "component_2",
+            "title": "交通及通訊類年增率",
+            "value": "2026-11 · 4.68％，前期 4.35％",
+            "url": "https://data.gov.tw/dataset/9158"
+          }
+        ],
+        "reference": "2.53％",
+        "source_fetched_at": {
+          "dgbas_cpi": "2027-01-01T03:50:30+00:00",
+          "dgbas_news": "2027-01-01T03:50:22+00:00",
+          "cbc_rates": "2027-01-01T03:50:20+00:00",
+          "cbc_news": "2027-01-01T03:50:29+00:00",
+          "cbc_calendar": "2027-01-01T03:50:21+00:00",
+          "tw_trade": "2027-01-01T03:50:22+00:00",
+          "bls_series": "2027-01-01T03:50:22+00:00",
+          "fed_news": "2027-01-01T03:50:22+00:00",
+          "fed_calendar": "2027-01-01T03:50:22+00:00",
+          "bea_news": "2027-01-01T03:50:23+00:00",
+          "gdelt": "2027-01-01T03:50:23+00:00",
+          "google_trends": "2027-01-01T03:50:23+00:00",
+          "wiki_attention": "2027-01-01T03:50:24+00:00"
+        },
+        "evidence_fingerprint": "e2749baee257402077f3ecd9ce75160cc81bc4132f68d5ec7cc5b3ee1e2f1a6e"
+      },
+      "forecast_status": "experimental",
+      "forecast_history": [
+        {
+          "probabilities": {
+            "up": 42,
+            "flat": 35,
+            "down": 23
+          },
+          "factors": [
+            {
+              "evidence_id": "component_0",
+              "outcome": "up",
+              "impact": "支持",
+              "observation": "2026-11 · 2.48％，前期 2.06％"
+            },
+            {
+              "evidence_id": "component_2",
+              "outcome": "up",
+              "impact": "支持",
+              "observation": "2026-11 · 4.68％，前期 4.35％"
+            },
+            {
+              "evidence_id": "component_1",
+              "outcome": "flat",
+              "impact": "不確定",
+              "observation": "2026-11 · 2.12％，前期 2.10％"
+            }
+          ],
+          "model": "qwen3.5:9b-vibe-64k",
+          "issued_at": "2027-01-01T03:50:59+00:00",
+          "evidence_cutoff": "2027-01-01T03:50:30+00:00",
+          "version": 4,
+          "provider": "ollama",
+          "issue_deadline": "2027-01-08T16:00:00+08:00",
+          "evidence": [
+            {
+              "id": "latest",
+              "title": "最新 臺灣 CPI 年增率",
+              "value": "2026-11 · 2.53％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "trend",
+              "title": "近六期變化",
+              "value": "2.56％ → 2.52％ → 2.05％ → 2.76％ → 2.35％ → 2.53％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "frequency",
+              "title": "近三年方向分布",
+              "value": "上升 41.0％ · 持平 12.8％ · 下降 46.2％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "component_0",
+              "title": "食物類年增率",
+              "value": "2026-11 · 2.48％，前期 2.06％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "component_1",
+              "title": "居住類年增率",
+              "value": "2026-11 · 2.12％，前期 2.10％",
+              "url": "https://data.gov.tw/dataset/9158"
+            },
+            {
+              "id": "component_2",
+              "title": "交通及通訊類年增率",
+              "value": "2026-11 · 4.68％，前期 4.35％",
+              "url": "https://data.gov.tw/dataset/9158"
+            }
+          ],
+          "reference": "2.53％",
+          "source_fetched_at": {
+            "dgbas_cpi": "2027-01-01T03:50:30+00:00",
+            "dgbas_news": "2027-01-01T03:50:22+00:00",
+            "cbc_rates": "2027-01-01T03:50:20+00:00",
+            "cbc_news": "2027-01-01T03:50:29+00:00",
+            "cbc_calendar": "2027-01-01T03:50:21+00:00",
+            "tw_trade": "2027-01-01T03:50:22+00:00",
+            "bls_series": "2027-01-01T03:50:22+00:00",
+            "fed_news": "2027-01-01T03:50:22+00:00",
+            "fed_calendar": "2027-01-01T03:50:22+00:00",
+            "bea_news": "2027-01-01T03:50:23+00:00",
+            "gdelt": "2027-01-01T03:50:23+00:00",
+            "google_trends": "2027-01-01T03:50:23+00:00",
+            "wiki_attention": "2027-01-01T03:50:24+00:00"
+          },
+          "evidence_fingerprint": "e2749baee257402077f3ecd9ce75160cc81bc4132f68d5ec7cc5b3ee1e2f1a6e"
+        }
+      ],
+      "heat": {
+        "score": 19,
+        "coverage": 40,
+        "factors": [
+          {
+            "id": "google",
+            "label": "Google 臺灣熱搜",
+            "value": null,
+            "weight": 35,
+            "detail": "未取得相符的熱門榜數字",
+            "source_url": "https://trends.google.com/trending?geo=TW",
+            "observed_at": "2027-01-01T03:50:23+00:00"
+          },
+          {
+            "id": "media",
+            "label": "近 24 小時媒體線索",
+            "value": null,
+            "weight": 25,
+            "detail": "取樣中未找到可可靠比對的網域",
+            "source_url": "https://www.gdeltproject.org/",
+            "observed_at": "2027-01-01T03:50:23+00:00"
+          },
+          {
+            "id": "wiki",
+            "label": "中文維基主題關注",
+            "value": 55,
+            "weight": 20,
+            "detail": "「消費者物價指數」2026-12-30 約 1.25 倍於前七日均值",
+            "source_url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
+            "observed_at": "2027-01-01T03:50:24+00:00"
+          },
+          {
+            "id": "deadline",
+            "label": "發布臨近",
+            "value": 0,
+            "weight": 20,
+            "detail": "離截止約 172 小時",
+            "source_url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236918/news11511.pdf#page=6",
+            "observed_at": "2027-01-01T03:50:30+00:00"
+          }
+        ],
+        "measured_at": "2027-01-01T03:50:30+00:00"
+      }
+    }
+  ],
+  "archive": [],
+  "sources": [
+    {
+      "id": "dgbas_cpi",
+      "name": "主計總處 CPI",
+      "url": "https://data.gov.tw/dataset/9158",
+      "license": "https://data.gov.tw/license",
+      "last_success": "2027-01-01T03:50:30+00:00",
+      "state": "ok",
+      "rows": 668,
+      "checked_at": "2027-01-01T03:50:30+00:00"
+    },
+    {
+      "id": "dgbas_news",
+      "name": "主計總處新聞稿",
+      "url": "https://www.dgbas.gov.tw/cp.aspx?n=3744&s=1196",
+      "license": "https://www.dgbas.gov.tw/cp.aspx?n=3605&s=553",
+      "last_success": "2027-01-01T03:50:22+00:00",
+      "state": "ok",
+      "rows": 35,
+      "checked_at": "2027-01-01T03:50:22+00:00"
+    },
+    {
+      "id": "dgbas_calendar",
+      "name": "主計總處 CPI 發布日曆",
+      "url": "https://www.stat.gov.tw/News_NoticeCalendar.aspx?n=3717",
+      "license": "https://www.dgbas.gov.tw/cp.aspx?n=3605&s=553",
+      "last_success": null,
+      "state": "failed",
+      "error": "no authoritative next CPI date found in current releases",
+      "checked_at": "2027-01-01T03:50:22+00:00"
+    },
+    {
+      "id": "cbc_rates",
+      "name": "臺灣央行利率",
+      "url": "https://data.gov.tw/dataset/10783",
+      "license": "https://data.gov.tw/license",
+      "last_success": "2027-01-01T03:50:20+00:00",
+      "state": "ok",
+      "rows": 77,
+      "checked_at": "2027-01-01T03:50:20+00:00"
+    },
+    {
+      "id": "cbc_news",
+      "name": "臺灣央行決議",
+      "url": "https://www.cbc.gov.tw/tw/np-357-1.html",
+      "license": "https://www.cbc.gov.tw/en/cp-958-40419-F8209-2.html",
+      "last_success": "2027-01-01T03:50:29+00:00",
+      "state": "ok",
+      "rows": 12,
+      "checked_at": "2027-01-01T03:50:29+00:00"
+    },
+    {
+      "id": "cbc_calendar",
+      "name": "臺灣央行會議日曆",
+      "url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
+      "license": "https://www.cbc.gov.tw/en/cp-958-40419-F8209-2.html",
+      "last_success": "2027-01-01T03:50:21+00:00",
+      "state": "ok",
+      "rows": 4,
+      "checked_at": "2027-01-01T03:50:21+00:00"
+    },
+    {
+      "id": "tw_trade",
+      "name": "財政部進出口貿易值",
+      "url": "https://data.gov.tw/dataset/8378",
+      "license": "https://data.gov.tw/license",
+      "last_success": "2027-01-01T03:50:22+00:00",
+      "state": "ok",
+      "rows": 25,
+      "checked_at": "2027-01-01T03:50:22+00:00"
+    },
+    {
+      "id": "bls_series",
+      "name": "美國勞工統計局 CPI、失業率、非農",
+      "url": "https://www.bls.gov/developers/",
+      "license": "https://www.bls.gov/opub/copyright-information.htm",
+      "last_success": "2027-01-01T03:50:22+00:00",
+      "state": "ok",
+      "rows": 531,
+      "checked_at": "2027-01-01T03:50:22+00:00"
+    },
+    {
+      "id": "bls_calendar",
+      "name": "美國勞工統計局發布日曆",
+      "url": "https://www.bls.gov/schedule/",
+      "license": "https://www.bls.gov/opub/copyright-information.htm",
+      "last_success": null,
+      "state": "failed",
+      "error": "HTTP 403",
+      "checked_at": "2027-01-01T03:50:22+00:00"
+    },
+    {
+      "id": "fed_news",
+      "name": "聯準會貨幣政策公告",
+      "url": "https://www.federalreserve.gov/feeds/feeds.htm",
+      "license": "https://www.federalreserve.gov/disclaimer.htm",
+      "last_success": "2027-01-01T03:50:22+00:00",
+      "state": "ok",
+      "rows": 15,
+      "checked_at": "2027-01-01T03:50:22+00:00"
+    },
+    {
+      "id": "fed_calendar",
+      "name": "聯準會 2027 FOMC 日曆",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "license": "https://www.federalreserve.gov/disclaimer.htm",
+      "last_success": "2027-01-01T03:50:22+00:00",
+      "state": "ok",
+      "rows": 8,
+      "checked_at": "2027-01-01T03:50:22+00:00"
+    },
+    {
+      "id": "bea_news",
+      "name": "美國經濟分析局公告",
+      "url": "https://www.bea.gov/resources/for-developers",
+      "license": "https://www.bea.gov/help/faq/145",
+      "last_success": "2027-01-01T03:50:23+00:00",
+      "state": "ok",
+      "rows": 35,
+      "checked_at": "2027-01-01T03:50:23+00:00"
+    },
+    {
+      "id": "gdelt",
+      "name": "GDELT 臺灣新聞線索",
+      "url": "https://www.gdeltproject.org/",
+      "license": "https://www.gdeltproject.org/about.html#termsofuse",
+      "last_success": "2027-01-01T03:50:23+00:00",
+      "state": "ok",
+      "rows": 3,
+      "checked_at": "2027-01-01T03:50:23+00:00"
+    },
+    {
+      "id": "google_trends",
+      "name": "Google 臺灣熱搜 RSS",
+      "url": "https://trends.google.com/trending?geo=TW",
+      "license": "https://support.google.com/trends/answer/4365538",
+      "last_success": "2027-01-01T03:50:23+00:00",
+      "state": "ok",
+      "rows": 10,
+      "checked_at": "2027-01-01T03:50:23+00:00"
+    },
+    {
+      "id": "wiki_attention",
+      "name": "Wikimedia 中文主題閱讀量",
+      "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
+      "license": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
+      "last_success": "2027-01-01T03:50:24+00:00",
+      "state": "ok",
+      "rows": 36,
+      "checked_at": "2027-01-01T03:50:24+00:00"
+    }
+  ],
+  "updates": [
+    {
+      "title": "114年電子商務統計結果",
+      "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236969",
+      "published_at": "2026-12-23T16:00:00+00:00",
+      "source": "主計總處新聞稿"
+    },
+    {
+      "title": "115年11月就業人數為1,163.4萬人，失業人數為39.8萬人，失業率為3.31%，季調失業率為3.33%，勞動力參與率為59.56%",
+      "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236955",
+      "published_at": "2026-12-22T16:00:00+00:00",
+      "source": "主計總處新聞稿"
+    },
+    {
+      "title": "114年社會保障支出統計",
+      "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236930",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "source": "主計總處新聞稿"
+    },
+    {
+      "title": "115年10月工業及服務業本國籍全時員工人數為754萬8千人，經常性薪資中位數為41,482元，平均數為52,622元，分別年增3.07%及2.90%",
+      "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236928",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "source": "主計總處新聞稿"
+    },
+    {
+      "title": "中央銀行理監事聯席會議決議新聞稿",
+      "url": "https://www.cbc.gov.tw/tw/cp-357-197347-b0c83-1.html",
+      "published_at": "2026-12-17",
+      "discount_rate": 2.125,
+      "source": "臺灣央行決議"
+    },
+    {
+      "title": "中央銀行理監事聯席會議決議新聞稿",
+      "url": "https://www.cbc.gov.tw/tw/cp-357-192864-4319f-1.html",
+      "published_at": "2026-09-17",
+      "discount_rate": 2.0,
+      "source": "臺灣央行決議"
+    },
+    {
+      "title": "中央銀行理監事聯席會議決議新聞稿",
+      "url": "https://www.cbc.gov.tw/tw/cp-357-192416-38c80-1.html",
+      "published_at": null,
+      "source": "臺灣央行決議"
+    },
+    {
+      "title": "中央銀行理監事聯席會議決議新聞稿",
+      "url": "https://www.cbc.gov.tw/tw/cp-357-190951-367ba-1.html",
+      "published_at": null,
+      "source": "臺灣央行決議"
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "source": "聯準會貨幣政策公告"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "source": "聯準會貨幣政策公告"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "source": "聯準會貨幣政策公告"
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "published_at": "2026-11-24T19:00:00+00:00",
+      "source": "聯準會貨幣政策公告"
+    },
+    {
+      "title": "Personal Income and Outlays, November 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "published_at": "2026-12-23T08:30:00-05:00",
+      "source": "美國經濟分析局公告"
+    },
+    {
+      "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "published_at": "2026-12-23T08:30:00-05:00",
+      "source": "美國經濟分析局公告"
+    },
+    {
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "published_at": "2026-12-18T08:30:00-05:00",
+      "source": "美國經濟分析局公告"
+    },
+    {
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "published_at": "2026-12-10T08:30:00-05:00",
+      "source": "美國經濟分析局公告"
+    }
+  ],
+  "news_leads": [
+    {
+      "url": "http://www.rockymounttelegram.com/news/world/from-australia-to-kenya-to-south-korea-crowds-ring-in-2027-with-fireworks-and-hopes/article_de134998-bfae-5157-9a90-16834b9928eb.html",
+      "domain": "rockymounttelegram.com",
+      "gdelt_observed_at": "2027-01-01T04:00:00+00:00"
+    },
+    {
+      "url": "https://www.dailymirror.lk/breaking-news/China-projects-economy-to-reach-148-trillion-yuan-as-Xi-Jinping-welcomes-2027/108-358443",
+      "domain": "dailymirror.lk",
+      "gdelt_observed_at": "2027-01-01T04:00:00+00:00"
+    },
+    {
+      "url": "http://www.reflector.com/news/national/from-australia-to-kenya-to-south-korea-crowds-ring-in-2027-with-fireworks-and-hopes/article_e44f427f-d5f5-59ec-9d3a-6c4baac407f8.html",
+      "domain": "reflector.com",
+      "gdelt_observed_at": "2027-01-01T04:00:00+00:00"
+    },
+    {
+      "url": "https://www.ghanamma.com/2027/01/01/latest-developments-world-welcomes-2027-2/",
+      "domain": "ghanamma.com",
+      "gdelt_observed_at": "2027-01-01T03:30:00+00:00"
+    },
+    {
+      "url": "https://nypost.com/2026/12/31/world-news/37-flights-slated-to-take-off-in-2027-will-literally-travel-back-in-time-and-celebrate-new-years-twice/",
+      "domain": "nypost.com",
+      "gdelt_observed_at": "2027-01-01T03:30:00+00:00"
+    },
+    {
+      "url": "https://www.wvgazettemail.com/ap/international/fireworks-light-up-sydney-and-auckland-as-the-world-welcomes-2027-with-heightened-security/article_95b53c8e-b1d3-5dd7-8d56-dbe2e65e8b1e.html",
+      "domain": "wvgazettemail.com",
+      "gdelt_observed_at": "2027-01-01T03:30:00+00:00"
+    },
+    {
+      "url": "https://www.ibtimes.com.au/india-sensex-stocks-watch-2027-1882562",
+      "domain": "ibtimes.com.au",
+      "gdelt_observed_at": "2027-01-01T03:30:00+00:00"
+    },
+    {
+      "url": "https://www.ibtimes.com.au/ai-stocks-winners-losers-investors-watch-1882564",
+      "domain": "ibtimes.com.au",
+      "gdelt_observed_at": "2027-01-01T03:30:00+00:00"
+    },
+    {
+      "url": "https://www.jamaicaobserver.com/2026/12/31/least-37-flights-set-take-off-2027-land-2026/",
+      "domain": "jamaicaobserver.com",
+      "gdelt_observed_at": "2027-01-01T03:30:00+00:00"
+    }
+  ],
+  "next_fomc": "2027-01-27"
+}

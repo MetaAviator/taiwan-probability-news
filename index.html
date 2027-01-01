@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>未來走向｜臺灣機率新聞</title>
+  <meta name="description" content="追蹤臺灣與全球宏觀事件的機率、影響因子、熱度與官方結果。">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="./">未來走向</a>
+      <nav aria-label="區段導覽">
+        <a href="#events">事件</a><a href="#archive">結算</a><a href="#updates">官方更新</a><a href="#sources">資料來源</a>
+      </nav>
+    </div>
+  </header>
+  <main class="frame">
+    <section class="intro" aria-labelledby="heading">
+      <div>
+        <p class="subtitle">臺灣機率新聞</p>
+        <h1 id="heading">下一步會怎麼走？</h1>
+      </div>
+      <p id="snapshot-time" class="timestamp" aria-live="polite">載入資料快照中</p>
+    </section>
+    <section id="events" class="event-section" aria-label="事件與預測">
+      <div class="toolbar">
+        <div class="filters" aria-label="地區篩選">
+          <button type="button" data-region="全部" aria-pressed="true">全部事件</button>
+          <button type="button" data-region="臺灣" aria-pressed="false">臺灣</button>
+          <button type="button" data-region="美國" aria-pressed="false">美國</button>
+        </div>
+        <label class="order" for="event-order">排序
+          <select id="event-order"><option value="heat">熱門優先</option><option value="date">發布時間</option></select>
+        </label>
+      </div>
+      <div id="event-list" class="event-list"></div>
+    </section>
+    <section id="archive" class="lower-section">
+      <h2>結算與歷史</h2>
+      <div id="archive-list" class="event-list"></div>
+    </section>
+    <section id="updates" class="lower-section">
+      <h2>官方更新</h2>
+      <ul id="update-list" class="updates"></ul>
+      <p id="fomc" class="muted"></p>
+    </section>
+    <section id="leads" class="lower-section" hidden>
+      <h2>待查證新聞線索</h2>
+      <p class="muted">GDELT 發現的第三方連結。時間為資料觀測時間。</p>
+      <ul id="lead-list" class="updates"></ul>
+    </section>
+    <section id="sources" class="lower-section">
+      <h2>資料來源與授權</h2>
+      <ul id="source-list" class="sources"></ul>
+    </section>
+  </main>
+</body>
+</html>
